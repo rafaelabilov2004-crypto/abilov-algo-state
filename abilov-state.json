@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1796079582.5651898,
+  "updated_ts": 1796079647.529073,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 472,
+      "loop_n": 473,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1796079582.563711
+      "heartbeat_ts": 1796079647.52832
     }
   },
   "control": {
@@ -1255,8 +1255,8 @@
   "phase5": {
     "day": {
       "period": "day",
-      "start": "2026-11-30",
-      "end": "2026-12-01",
+      "start": "2026-12-01",
+      "end": "2026-12-02",
       "trades": 0,
       "wins": 0,
       "losses": 0,
@@ -1283,8 +1283,8 @@
     },
     "month": {
       "period": "month",
-      "start": "2026-11-01",
-      "end": "2026-12-01",
+      "start": "2026-12-01",
+      "end": "2027-01-01",
       "trades": 0,
       "wins": 0,
       "losses": 0,
@@ -2375,6 +2375,44 @@
             "t": 1796065899.664099,
             "kind": "open",
             "px": 43.29499816894531
+          }
+        ]
+      },
+      {
+        "symbol": "ETHUSD",
+        "side": "LONG",
+        "strategy": "confluence",
+        "entry": 1657.6800537109375,
+        "sl": 1617.33453152,
+        "tp_levels": [
+          1700.04285201,
+          1730.30199366,
+          1760.5611353,
+          1778.71662029
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_4",
+          "rsi",
+          "macd",
+          "stoch",
+          "sentiment"
+        ],
+        "tp_idx": 0,
+        "opened_ts": 1796079647.52322,
+        "ts": 1796079646.709972,
+        "timeframe": "1h",
+        "msg_id": 3469,
+        "updates": [
+          {
+            "t": 1796079647.523221,
+            "kind": "open",
+            "px": 1657.6800537109375
           }
         ]
       }
