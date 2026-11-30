@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1796021964.054677,
+  "updated_ts": 1796022032.5311391,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 234,
+      "loop_n": 235,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1796021964.054066
+      "heartbeat_ts": 1796022032.529769
     }
   },
   "control": {
@@ -2418,6 +2418,46 @@
             "kind": "TP1",
             "px": 1670.47241783,
             "pct": 1.55
+          }
+        ]
+      },
+      {
+        "symbol": "US30",
+        "side": "LONG",
+        "strategy": "confluence",
+        "entry": 51003.0,
+        "sl": 50563.05694465,
+        "tp_levels": [
+          51464.94020812,
+          51794.89749964,
+          52124.85479116,
+          52322.82916606
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_9",
+          "ema_trend",
+          "adx_strong",
+          "rsi",
+          "macd",
+          "supertrend",
+          "pat_pin_bar"
+        ],
+        "tp_idx": 0,
+        "opened_ts": 1796022032.52254,
+        "ts": 1796022030.864811,
+        "timeframe": "1h",
+        "msg_id": 3447,
+        "updates": [
+          {
+            "t": 1796022032.522542,
+            "kind": "open",
+            "px": 51003.0
           }
         ]
       }
