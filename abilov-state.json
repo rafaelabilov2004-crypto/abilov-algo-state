@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1796037448.348187,
+  "updated_ts": 1796037516.587751,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 473,
+      "loop_n": 474,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1796037448.3477068
+      "heartbeat_ts": 1796037516.587422
     }
   },
   "control": {
@@ -2470,6 +2470,45 @@
             "t": 1796022032.522542,
             "kind": "open",
             "px": 51003.0
+          }
+        ]
+      },
+      {
+        "symbol": "USOIL",
+        "side": "SHORT",
+        "strategy": "confluence",
+        "entry": 83.83999633789062,
+        "sl": 85.23321902,
+        "tp_levels": [
+          82.37711252,
+          81.33219551,
+          80.2872785,
+          79.6603283
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_5",
+          "macd",
+          "stoch",
+          "supertrend",
+          "pat_pin_bar",
+          "pat_hammer"
+        ],
+        "tp_idx": 0,
+        "opened_ts": 1796037516.583636,
+        "ts": 1796037515.512995,
+        "timeframe": "1h",
+        "msg_id": 3452,
+        "updates": [
+          {
+            "t": 1796037516.583638,
+            "kind": "open",
+            "px": 83.83999633789062
           }
         ]
       }
