@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1796123598.5641,
+  "updated_ts": 1796130186.427819,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 2,
+      "loop_n": 0,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1796123598.56362
+      "heartbeat_ts": 1796130186.4275599
     }
   },
   "control": {
@@ -49,13 +49,11 @@
     "net_pnl": -691.82
   },
   "stats": {
-    "signals": 4,
+    "signals": 0,
     "entries": 0,
     "closes": 0,
     "updates": 0,
-    "rejections": {
-      "max_drawdown:0.151>=0.15": 2
-    },
+    "rejections": {},
     "wins": 0,
     "losses": 0
   },
@@ -65,8 +63,8 @@
     "usdt": null,
     "coins": [],
     "prices": {
-      "BTC/USDT": 59693.4,
-      "ETH/USDT": 1708.39
+      "BTC/USDT": 0.0,
+      "ETH/USDT": 0.0
     }
   },
   "open_positions": [],
@@ -1770,7 +1768,7 @@
           "supertrend",
           "sentiment"
         ],
-        "tp_idx": 1,
+        "tp_idx": 2,
         "opened_ts": 1795631465.289414,
         "ts": 1795631464.520131,
         "timeframe": "1h",
@@ -1786,6 +1784,12 @@
             "kind": "TP1",
             "px": 7297.71883151,
             "pct": 1.69
+          },
+          {
+            "t": 1796123602.6314619,
+            "kind": "TP2",
+            "px": 7384.30371116,
+            "pct": 2.9
           }
         ]
       },
@@ -2307,7 +2311,7 @@
           "pat_hammer",
           "sentiment"
         ],
-        "tp_idx": 0,
+        "tp_idx": 1,
         "opened_ts": 1796084091.679274,
         "ts": 1796084090.747069,
         "timeframe": "1h",
@@ -2317,6 +2321,12 @@
             "t": 1796084091.679274,
             "kind": "open",
             "px": 59455.26171875
+          },
+          {
+            "t": 1796123603.8401222,
+            "kind": "TP1",
+            "px": 60901.09029942,
+            "pct": 2.43
           }
         ]
       },
@@ -2356,6 +2366,46 @@
             "t": 1796116432.311085,
             "kind": "open",
             "px": 1.0917030572891235
+          }
+        ]
+      },
+      {
+        "symbol": "AUDUSD",
+        "side": "LONG",
+        "strategy": "confluence",
+        "entry": 0.6650704741477966,
+        "sl": 0.66241019,
+        "tp_levels": [
+          0.66786377,
+          0.66985898,
+          0.67185419,
+          0.67305132
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_7",
+          "ema_trend",
+          "adx_strong",
+          "rsi",
+          "macd",
+          "supertrend",
+          "pat_structure"
+        ],
+        "tp_idx": 0,
+        "opened_ts": 1796123605.759531,
+        "ts": 1796123605.046272,
+        "timeframe": "1h",
+        "msg_id": 3481,
+        "updates": [
+          {
+            "t": 1796123605.7595332,
+            "kind": "open",
+            "px": 0.6650704741477966
           }
         ]
       }
@@ -3812,45 +3862,45 @@
     },
     "news": [
       {
-        "title": "Russia blocks crypto purchases by investors from 'unfriendly' countries for six months",
+        "title": "Uphold buys DLT Finance to expand into regulated tokenized securities in Europe",
         "source": "CoinDesk",
         "ts": 0
       },
       {
-        "title": "WisdomTree wins UK regulatory approval to operate as a registered crypto provider",
+        "title": "Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes",
         "source": "CoinDesk",
         "ts": 0
       },
       {
-        "title": "Bitcoin reclaims $61,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
+        "title": "Live updates: Bitcoin bounces after disastrous November",
         "source": "CoinDesk",
         "ts": 0
       },
       {
-        "title": "Zcash holders favor faster 20-second blocks as Foundry seeks mining fixes first",
+        "title": "Bitcoin investor\u2019s Caribbean enclave would allow only crypto-focused banks",
         "source": "CoinDesk",
         "ts": 0
       },
       {
-        "title": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
+        "title": "Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed",
         "source": "CoinDesk",
         "ts": 0
       },
       {
-        "title": "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences",
+        "title": "OpenAI struggles to close $20 billion round after cutting valuation",
         "source": "CoinDesk",
         "ts": 0
       }
     ],
     "fx_rates": {
-      "XAUUSD": 3678.69995,
-      "XAGUSD": 44.21,
-      "EURUSD": 1.09218,
-      "GBPUSD": 1.30757,
-      "USDJPY": 159.78101,
-      "AUDUSD": 0.66507,
-      "NZDUSD": 0.54422,
-      "US100": 27320.0
+      "XAUUSD": 3693.1001,
+      "XAGUSD": 44.465,
+      "EURUSD": 1.09111,
+      "GBPUSD": 1.30559,
+      "USDJPY": 159.879,
+      "AUDUSD": 0.6652,
+      "NZDUSD": 0.54445,
+      "US100": 27323.75
     },
     "period_stats": {
       "day": {
