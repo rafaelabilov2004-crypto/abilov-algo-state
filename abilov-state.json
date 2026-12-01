@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1796135362.56015,
+  "updated_ts": 1796135432.9798772,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 22,
+      "loop_n": 23,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1796135362.559371
+      "heartbeat_ts": 1796135432.979577
     }
   },
   "control": {
@@ -1948,45 +1948,6 @@
       },
       {
         "symbol": "NVDA",
-        "side": "SHORT",
-        "strategy": "confluence",
-        "entry": 149.27000427246094,
-        "sl": 156.73350449,
-        "tp_levels": [
-          141.43332905,
-          135.83570389,
-          130.23807873,
-          126.87950363
-        ],
-        "tp_sizes": [
-          0.25,
-          0.25,
-          0.2,
-          0.3
-        ],
-        "reasons": [
-          "confluence_5",
-          "ema_trend",
-          "rsi",
-          "macd",
-          "vol_expansion",
-          "supertrend"
-        ],
-        "tp_idx": 0,
-        "opened_ts": 1795684127.069512,
-        "ts": 1795684125.842338,
-        "timeframe": "1h",
-        "msg_id": 3404,
-        "updates": [
-          {
-            "t": 1795684127.069514,
-            "kind": "open",
-            "px": 149.27000427246094
-          }
-        ]
-      },
-      {
-        "symbol": "NVDA",
         "side": "LONG",
         "strategy": "confluence",
         "entry": 150.27999877929688,
@@ -2352,6 +2313,56 @@
       }
     ],
     "closed": [
+      {
+        "symbol": "NVDA",
+        "side": "SHORT",
+        "strategy": "confluence",
+        "entry": 149.27000427246094,
+        "sl": 156.73350449,
+        "tp_levels": [
+          141.43332905,
+          135.83570389,
+          130.23807873,
+          126.87950363
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_5",
+          "ema_trend",
+          "rsi",
+          "macd",
+          "vol_expansion",
+          "supertrend"
+        ],
+        "tp_idx": 0,
+        "opened_ts": 1795684127.069512,
+        "ts": 1795684125.842338,
+        "timeframe": "1h",
+        "msg_id": 3404,
+        "updates": [
+          {
+            "t": 1795684127.069514,
+            "kind": "open",
+            "px": 149.27000427246094
+          },
+          {
+            "t": 1796135427.956426,
+            "kind": "SL",
+            "px": 156.73350449,
+            "pct": -5.0
+          }
+        ],
+        "exit": 156.73350449,
+        "reason": "SL",
+        "pct": -5.0,
+        "r_multiple": -1.0,
+        "closed_ts": 1796135427.956438
+      },
       {
         "symbol": "USOIL",
         "side": "SHORT",
@@ -3740,57 +3751,6 @@
         "pct": -3.934,
         "r_multiple": -1.0,
         "closed_ts": 1795684123.9732149
-      },
-      {
-        "symbol": "NVDA",
-        "side": "SHORT",
-        "strategy": "confluence",
-        "entry": 142.16000366210938,
-        "sl": 149.26800385,
-        "tp_levels": [
-          134.69660347,
-          129.36560333,
-          124.0346032,
-          120.83600311
-        ],
-        "tp_sizes": [
-          0.25,
-          0.25,
-          0.2,
-          0.3
-        ],
-        "reasons": [
-          "confluence_7",
-          "ema_trend",
-          "adx_strong",
-          "rsi",
-          "macd",
-          "vol_expansion",
-          "supertrend"
-        ],
-        "tp_idx": 0,
-        "opened_ts": 1795617105.257447,
-        "ts": 1795617104.4085271,
-        "timeframe": "1h",
-        "msg_id": 3373,
-        "updates": [
-          {
-            "t": 1795617105.257447,
-            "kind": "open",
-            "px": 142.16000366210938
-          },
-          {
-            "t": 1795684123.34785,
-            "kind": "SL",
-            "px": 149.26800385,
-            "pct": -5.0
-          }
-        ],
-        "exit": 149.26800385,
-        "reason": "SL",
-        "pct": -5.0,
-        "r_multiple": -1.0,
-        "closed_ts": 1795684123.3478599
       }
     ]
   },
@@ -3833,14 +3793,14 @@
       }
     ],
     "fx_rates": {
-      "XAUUSD": 3663.19995,
-      "XAGUSD": 43.775,
+      "XAUUSD": 3667.80005,
+      "XAGUSD": 43.83,
       "EURUSD": 1.08944,
-      "GBPUSD": 1.30388,
-      "USDJPY": 159.88699,
-      "AUDUSD": 0.66445,
-      "NZDUSD": 0.54395,
-      "US100": 27184.25
+      "GBPUSD": 1.30375,
+      "USDJPY": 159.91701,
+      "AUDUSD": 0.66441,
+      "NZDUSD": 0.54392,
+      "US100": 27197.25
     },
     "period_stats": {
       "day": {
@@ -3865,10 +3825,10 @@
   },
   "challenge": {
     "start": 1000.0,
-    "balance": 1496.15,
+    "balance": 1421.35,
     "currency": "$",
-    "total_return_pct": 49.62,
-    "closed": 917,
+    "total_return_pct": 42.13,
+    "closed": 918,
     "wins": 226,
     "peak": 2838.55
   }
