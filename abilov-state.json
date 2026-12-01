@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1796116432.316702,
+  "updated_ts": 1796123598.5641,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 1,
+      "loop_n": 2,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1796116432.316364
+      "heartbeat_ts": 1796123598.56362
     }
   },
   "control": {
@@ -49,11 +49,13 @@
     "net_pnl": -691.82
   },
   "stats": {
-    "signals": 0,
+    "signals": 4,
     "entries": 0,
     "closes": 0,
     "updates": 0,
-    "rejections": {},
+    "rejections": {
+      "max_drawdown:0.151>=0.15": 2
+    },
     "wins": 0,
     "losses": 0
   },
@@ -63,8 +65,8 @@
     "usdt": null,
     "coins": [],
     "prices": {
-      "BTC/USDT": 0.0,
-      "ETH/USDT": 0.0
+      "BTC/USDT": 59693.4,
+      "ETH/USDT": 1708.39
     }
   },
   "open_positions": [],
@@ -3810,7 +3812,17 @@
     },
     "news": [
       {
-        "title": "Bitcoin reclaims $60,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
+        "title": "Russia blocks crypto purchases by investors from 'unfriendly' countries for six months",
+        "source": "CoinDesk",
+        "ts": 0
+      },
+      {
+        "title": "WisdomTree wins UK regulatory approval to operate as a registered crypto provider",
+        "source": "CoinDesk",
+        "ts": 0
+      },
+      {
+        "title": "Bitcoin reclaims $61,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
         "source": "CoinDesk",
         "ts": 0
       },
@@ -3828,27 +3840,17 @@
         "title": "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences",
         "source": "CoinDesk",
         "ts": 0
-      },
-      {
-        "title": "U.S. Senate committee advances CFTC nominees to final vote",
-        "source": "CoinDesk",
-        "ts": 0
-      },
-      {
-        "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
-        "source": "CoinDesk",
-        "ts": 0
       }
     ],
     "fx_rates": {
-      "XAUUSD": 3675.19995,
-      "XAGUSD": 44.23,
-      "EURUSD": 1.0917,
-      "GBPUSD": 1.30751,
-      "USDJPY": 159.735,
-      "AUDUSD": 0.6656,
-      "NZDUSD": 0.5441,
-      "US100": 27191.0
+      "XAUUSD": 3678.69995,
+      "XAGUSD": 44.21,
+      "EURUSD": 1.09218,
+      "GBPUSD": 1.30757,
+      "USDJPY": 159.78101,
+      "AUDUSD": 0.66507,
+      "NZDUSD": 0.54422,
+      "US100": 27320.0
     },
     "period_stats": {
       "day": {
