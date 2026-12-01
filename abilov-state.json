@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1796136015.7069921,
+  "updated_ts": 1796136084.353894,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 32,
+      "loop_n": 33,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1796136015.706196
+      "heartbeat_ts": 1796136084.353483
     }
   },
   "control": {
@@ -2314,6 +2314,45 @@
             "t": 1796134661.102116,
             "kind": "open",
             "px": 85.68000030517578
+          }
+        ]
+      },
+      {
+        "symbol": "NVDA",
+        "side": "SHORT",
+        "strategy": "confluence",
+        "entry": 156.10000610351562,
+        "sl": 163.90500641,
+        "tp_levels": [
+          147.90475578,
+          142.05100555,
+          136.19725533,
+          132.68500519
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_5",
+          "ema_trend",
+          "stoch",
+          "supertrend",
+          "pat_pin_bar",
+          "pat_hammer"
+        ],
+        "tp_idx": 0,
+        "opened_ts": 1796136084.34905,
+        "ts": 1796136083.629923,
+        "timeframe": "1h",
+        "msg_id": 3489,
+        "updates": [
+          {
+            "t": 1796136084.34905,
+            "kind": "open",
+            "px": 156.10000610351562
           }
         ]
       }
