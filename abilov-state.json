@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1796130772.426541,
+  "updated_ts": 1796134647.932277,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 10,
+      "loop_n": 11,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1796130772.425802
+      "heartbeat_ts": 1796134647.9317172
     }
   },
   "control": {
@@ -49,11 +49,13 @@
     "net_pnl": -691.82
   },
   "stats": {
-    "signals": 0,
+    "signals": 4,
     "entries": 0,
     "closes": 0,
     "updates": 0,
-    "rejections": {},
+    "rejections": {
+      "max_drawdown:0.151>=0.15": 2
+    },
     "wins": 0,
     "losses": 0
   },
@@ -63,8 +65,8 @@
     "usdt": null,
     "coins": [],
     "prices": {
-      "BTC/USDT": 0.0,
-      "ETH/USDT": 0.0
+      "BTC/USDT": 59781.3,
+      "ETH/USDT": 1710.24
     }
   },
   "open_positions": [],
@@ -3845,6 +3847,11 @@
     },
     "news": [
       {
+        "title": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
+        "source": "CoinDesk",
+        "ts": 0
+      },
+      {
         "title": "Uphold buys DLT Finance to expand into regulated tokenized securities in Europe",
         "source": "CoinDesk",
         "ts": 0
@@ -3868,22 +3875,17 @@
         "title": "Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed",
         "source": "CoinDesk",
         "ts": 0
-      },
-      {
-        "title": "OpenAI struggles to close $20 billion round after cutting valuation",
-        "source": "CoinDesk",
-        "ts": 0
       }
     ],
     "fx_rates": {
-      "XAUUSD": 3694.80005,
-      "XAGUSD": 44.53,
-      "EURUSD": 1.09099,
-      "GBPUSD": 1.3056,
-      "USDJPY": 159.86099,
-      "AUDUSD": 0.66511,
-      "NZDUSD": 0.54445,
-      "US100": 27337.75
+      "XAUUSD": 3665.0,
+      "XAGUSD": 43.885,
+      "EURUSD": 1.08897,
+      "GBPUSD": 1.30339,
+      "USDJPY": 159.94099,
+      "AUDUSD": 0.66441,
+      "NZDUSD": 0.54395,
+      "US100": 27214.5
     },
     "period_stats": {
       "day": {
