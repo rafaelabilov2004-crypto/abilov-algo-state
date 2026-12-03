@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1796300990.2509,
+  "updated_ts": 1796303269.242799,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 10,
+      "loop_n": 11,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1796300990.2505689
+      "heartbeat_ts": 1796303269.242512
     }
   },
   "control": {
@@ -49,11 +49,13 @@
     "net_pnl": -691.82
   },
   "stats": {
-    "signals": 2,
+    "signals": 6,
     "entries": 0,
     "closes": 0,
     "updates": 0,
-    "rejections": {},
+    "rejections": {
+      "max_drawdown:0.151>=0.15": 4
+    },
     "wins": 0,
     "losses": 0
   },
@@ -63,8 +65,8 @@
     "usdt": null,
     "coins": [],
     "prices": {
-      "BTC/USDT": 0.0,
-      "ETH/USDT": 0.0
+      "BTC/USDT": 52944.6,
+      "ETH/USDT": 1525.22
     }
   },
   "open_positions": [],
@@ -2186,7 +2188,7 @@
           "donchian",
           "pat_structure"
         ],
-        "tp_idx": 0,
+        "tp_idx": 1,
         "opened_ts": 1796282145.09824,
         "ts": 1796282143.850338,
         "timeframe": "1h",
@@ -2196,6 +2198,12 @@
             "t": 1796282145.098241,
             "kind": "open",
             "px": 51026.0
+          },
+          {
+            "t": 1796301005.952729,
+            "kind": "TP1",
+            "px": 50771.73452693,
+            "pct": 0.5
           }
         ]
       },
@@ -3809,6 +3817,11 @@
     },
     "news": [
       {
+        "title": "As bitcoin wilts, there\u2019s one crypto-market sector that\u2019s forging ahead",
+        "source": "CoinDesk",
+        "ts": 0
+      },
+      {
         "title": "Zcash moves closer to quantum-safe transactions with new upgrade targeted in weeks",
         "source": "CoinDesk",
         "ts": 0
@@ -3832,22 +3845,17 @@
         "title": "Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning",
         "source": "CoinDesk",
         "ts": 0
-      },
-      {
-        "title": "Four wallets dormant for 17 years move 50 BTC each after NSA quantum alert",
-        "source": "CoinDesk",
-        "ts": 0
       }
     ],
     "fx_rates": {
-      "XAUUSD": 3772.30005,
-      "XAGUSD": 46.315,
+      "XAUUSD": 3779.6001,
+      "XAGUSD": 46.525,
       "EURUSD": 1.08307,
-      "GBPUSD": 1.29776,
-      "USDJPY": 160.411,
-      "AUDUSD": 0.66138,
-      "NZDUSD": 0.53999,
-      "US100": 27063.5
+      "GBPUSD": 1.29831,
+      "USDJPY": 160.338,
+      "AUDUSD": 0.66186,
+      "NZDUSD": 0.54037,
+      "US100": 27066.5
     },
     "period_stats": {
       "day": {
