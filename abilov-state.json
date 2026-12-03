@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1796291575.727932,
+  "updated_ts": 1796291643.216351,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 4,
+      "loop_n": 5,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1796291575.727458
+      "heartbeat_ts": 1796291643.216068
     }
   },
   "control": {
@@ -2136,7 +2136,7 @@
           "supertrend",
           "pat_structure"
         ],
-        "tp_idx": 1,
+        "tp_idx": 3,
         "opened_ts": 1796278692.39362,
         "ts": 1796278690.887554,
         "timeframe": "1h",
@@ -2152,6 +2152,18 @@
             "kind": "TP1",
             "px": 54659.30019005,
             "pct": 2.63
+          },
+          {
+            "t": 1796291640.1882381,
+            "kind": "TP2",
+            "px": 53603.12789276,
+            "pct": 4.52
+          },
+          {
+            "t": 1796291640.4283788,
+            "kind": "TP3",
+            "px": 52546.95559548,
+            "pct": 6.4
           }
         ]
       },
@@ -2385,6 +2397,46 @@
             "t": 1796291390.195689,
             "kind": "open",
             "px": 27357.25
+          }
+        ]
+      },
+      {
+        "symbol": "ETHUSD",
+        "side": "SHORT",
+        "strategy": "confluence",
+        "entry": 1516.260009765625,
+        "sl": 1571.92917524,
+        "tp_levels": [
+          1457.80738602,
+          1416.05551191,
+          1374.30363781,
+          1349.25251334
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_7",
+          "ema_trend",
+          "adx_strong",
+          "macd",
+          "donchian",
+          "vol_expansion",
+          "supertrend"
+        ],
+        "tp_idx": 0,
+        "opened_ts": 1796291643.210849,
+        "ts": 1796291642.501785,
+        "timeframe": "1h",
+        "msg_id": 3544,
+        "updates": [
+          {
+            "t": 1796291643.210851,
+            "kind": "open",
+            "px": 1516.260009765625
           }
         ]
       }
