@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1796282078.5634,
+  "updated_ts": 1796282145.10532,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 26,
+      "loop_n": 27,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1796282078.562768
+      "heartbeat_ts": 1796282145.104844
     }
   },
   "control": {
@@ -2315,6 +2315,44 @@
             "t": 1796281761.555735,
             "kind": "open",
             "px": 7405.75
+          }
+        ]
+      },
+      {
+        "symbol": "US30",
+        "side": "SHORT",
+        "strategy": "confluence",
+        "entry": 51026.0,
+        "sl": 51268.1575934,
+        "tp_levels": [
+          50771.73452693,
+          50590.11633188,
+          50408.49813682,
+          50299.52721979
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_4",
+          "rsi",
+          "macd",
+          "donchian",
+          "pat_structure"
+        ],
+        "tp_idx": 0,
+        "opened_ts": 1796282145.09824,
+        "ts": 1796282143.850338,
+        "timeframe": "1h",
+        "msg_id": 3534,
+        "updates": [
+          {
+            "t": 1796282145.098241,
+            "kind": "open",
+            "px": 51026.0
           }
         ]
       }
