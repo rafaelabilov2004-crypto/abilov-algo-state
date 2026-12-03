@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1796333379.582905,
+  "updated_ts": 1796333444.737113,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 144,
+      "loop_n": 145,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1796333379.582
+      "heartbeat_ts": 1796333444.736492
     }
   },
   "control": {
@@ -2258,45 +2258,6 @@
         ]
       },
       {
-        "symbol": "US100",
-        "side": "SHORT",
-        "strategy": "confluence",
-        "entry": 27357.25,
-        "sl": 27668.21461713,
-        "tp_levels": [
-          27030.73715201,
-          26797.51368917,
-          26564.29022632,
-          26424.35614861
-        ],
-        "tp_sizes": [
-          0.25,
-          0.25,
-          0.2,
-          0.3
-        ],
-        "reasons": [
-          "confluence_5",
-          "rsi",
-          "macd",
-          "stoch",
-          "pat_pin_bar",
-          "pat_hammer"
-        ],
-        "tp_idx": 0,
-        "opened_ts": 1796291390.195688,
-        "ts": 1796291389.430787,
-        "timeframe": "1h",
-        "msg_id": 3541,
-        "updates": [
-          {
-            "t": 1796291390.195689,
-            "kind": "open",
-            "px": 27357.25
-          }
-        ]
-      },
-      {
         "symbol": "ETHUSD",
         "side": "LONG",
         "strategy": "confluence",
@@ -2420,6 +2381,56 @@
       }
     ],
     "closed": [
+      {
+        "symbol": "US100",
+        "side": "SHORT",
+        "strategy": "confluence",
+        "entry": 27357.25,
+        "sl": 27668.21461713,
+        "tp_levels": [
+          27030.73715201,
+          26797.51368917,
+          26564.29022632,
+          26424.35614861
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_5",
+          "rsi",
+          "macd",
+          "stoch",
+          "pat_pin_bar",
+          "pat_hammer"
+        ],
+        "tp_idx": 0,
+        "opened_ts": 1796291390.195688,
+        "ts": 1796291389.430787,
+        "timeframe": "1h",
+        "msg_id": 3541,
+        "updates": [
+          {
+            "t": 1796291390.195689,
+            "kind": "open",
+            "px": 27357.25
+          },
+          {
+            "t": 1796333443.995295,
+            "kind": "SL",
+            "px": 27668.21461713,
+            "pct": -1.14
+          }
+        ],
+        "exit": 27668.21461713,
+        "reason": "SL",
+        "pct": -1.137,
+        "r_multiple": -1.0,
+        "closed_ts": 1796333443.995309
+      },
       {
         "symbol": "ETHUSD",
         "side": "SHORT",
@@ -3766,73 +3777,6 @@
         "pct": -1.662,
         "r_multiple": -1.0,
         "closed_ts": 1796134657.378245
-      },
-      {
-        "symbol": "USOIL",
-        "side": "LONG",
-        "strategy": "confluence",
-        "entry": 79.55000305175781,
-        "sl": 77.56127138,
-        "tp_levels": [
-          81.63817131,
-          83.12972006,
-          84.62126881,
-          85.51619806
-        ],
-        "tp_sizes": [
-          0.25,
-          0.25,
-          0.2,
-          0.3
-        ],
-        "reasons": [
-          "confluence_4",
-          "macd",
-          "supertrend",
-          "pat_structure",
-          "sentiment"
-        ],
-        "tp_idx": 3,
-        "opened_ts": 1795536137.475762,
-        "ts": 1795536136.73196,
-        "timeframe": "1h",
-        "msg_id": 3346,
-        "updates": [
-          {
-            "t": 1795536137.475765,
-            "kind": "open",
-            "px": 79.55000305175781
-          },
-          {
-            "t": 1795545458.0591629,
-            "kind": "TP1",
-            "px": 81.63817131,
-            "pct": 2.62
-          },
-          {
-            "t": 1795618918.561854,
-            "kind": "TP2",
-            "px": 83.12972006,
-            "pct": 4.5
-          },
-          {
-            "t": 1796049126.558544,
-            "kind": "TP3",
-            "px": 84.62126881,
-            "pct": 6.37
-          },
-          {
-            "t": 1796134654.572887,
-            "kind": "TP4",
-            "px": 85.51619806,
-            "pct": 7.5
-          }
-        ],
-        "exit": 85.51619806,
-        "reason": "TP4",
-        "pct": 7.5,
-        "r_multiple": 3.0,
-        "closed_ts": 1796134654.5729
       }
     ]
   },
@@ -3875,14 +3819,14 @@
       }
     ],
     "fx_rates": {
-      "XAUUSD": 3763.19995,
-      "XAGUSD": 46.17,
-      "EURUSD": 1.08202,
-      "GBPUSD": 1.29671,
-      "USDJPY": 160.86,
+      "XAUUSD": 3764.8999,
+      "XAGUSD": 46.165,
+      "EURUSD": 1.08213,
+      "GBPUSD": 1.2969,
+      "USDJPY": 160.86301,
       "AUDUSD": 0.66278,
-      "NZDUSD": 0.53946,
-      "US100": 27661.25
+      "NZDUSD": 0.53937,
+      "US100": 27689.5
     },
     "period_stats": {
       "day": {
@@ -3907,10 +3851,10 @@
   },
   "challenge": {
     "start": 1000.0,
-    "balance": 1604.02,
+    "balance": 1585.79,
     "currency": "$",
-    "total_return_pct": 60.4,
-    "closed": 940,
+    "total_return_pct": 58.58,
+    "closed": 941,
     "wins": 233,
     "peak": 2838.55
   }
