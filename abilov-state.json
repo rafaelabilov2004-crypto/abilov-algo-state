@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1796324373.265928,
+  "updated_ts": 1796324442.031662,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 4,
+      "loop_n": 5,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1796324373.2652102
+      "heartbeat_ts": 1796324442.0314822
     }
   },
   "control": {
@@ -2364,6 +2364,45 @@
             "t": 1796324187.431181,
             "kind": "open",
             "px": 1574.760009765625
+          }
+        ]
+      },
+      {
+        "symbol": "ETHUSD",
+        "side": "LONG",
+        "strategy": "confluence",
+        "entry": 1577.219970703125,
+        "sl": 1513.8878157,
+        "tp_levels": [
+          1643.71873345,
+          1691.2178497,
+          1738.71696595,
+          1767.2164357
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_5",
+          "macd",
+          "stoch",
+          "supertrend",
+          "pat_structure",
+          "sentiment"
+        ],
+        "tp_idx": 0,
+        "opened_ts": 1796324442.026881,
+        "ts": 1796324441.230169,
+        "timeframe": "1h",
+        "msg_id": 3555,
+        "updates": [
+          {
+            "t": 1796324442.0268831,
+            "kind": "open",
+            "px": 1577.219970703125
           }
         ]
       }
