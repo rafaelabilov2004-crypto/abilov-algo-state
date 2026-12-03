@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1796281178.159082,
+  "updated_ts": 1796281242.992959,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 12,
+      "loop_n": 13,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1796281178.158686
+      "heartbeat_ts": 1796281242.992615
     }
   },
   "control": {
@@ -2199,6 +2199,46 @@
             "px": 56137.94140625
           }
         ]
+      },
+      {
+        "symbol": "XAGUSD",
+        "side": "LONG",
+        "strategy": "confluence",
+        "entry": 46.084999084472656,
+        "sl": 44.85120834,
+        "tp_levels": [
+          47.38047937,
+          48.30582243,
+          49.23116548,
+          49.78637132
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_7",
+          "ema_trend",
+          "adx_strong",
+          "rsi",
+          "macd",
+          "donchian",
+          "supertrend"
+        ],
+        "tp_idx": 0,
+        "opened_ts": 1796281242.989105,
+        "ts": 1796281241.682902,
+        "timeframe": "1h",
+        "msg_id": 3531,
+        "updates": [
+          {
+            "t": 1796281242.989108,
+            "kind": "open",
+            "px": 46.084999084472656
+          }
+        ]
       }
     ],
     "closed": [
@@ -3646,7 +3686,7 @@
         "ts": 0
       },
       {
-        "title": "Bitcoin falls under $57,000 on renewed 50bps Fed hike talk, Trump Media loan fallout",
+        "title": "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
         "source": "CoinDesk",
         "ts": 0
       },
@@ -3672,14 +3712,14 @@
       }
     ],
     "fx_rates": {
-      "XAUUSD": 3712.1001,
-      "XAGUSD": 46.25,
-      "EURUSD": 1.08249,
-      "GBPUSD": 1.29673,
-      "USDJPY": 160.94299,
-      "AUDUSD": 0.66278,
-      "NZDUSD": 0.54025,
-      "US100": 27537.0
+      "XAUUSD": 3704.0,
+      "XAGUSD": 46.085,
+      "EURUSD": 1.0826,
+      "GBPUSD": 1.29697,
+      "USDJPY": 160.95,
+      "AUDUSD": 0.66291,
+      "NZDUSD": 0.54028,
+      "US100": 27533.25
     },
     "period_stats": {
       "day": {
