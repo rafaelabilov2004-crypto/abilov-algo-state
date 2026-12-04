@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1796366445.372413,
+  "updated_ts": 1796367476.347627,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -11,7 +11,7 @@
       "loop_n": 1,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1796366445.371918
+      "heartbeat_ts": 1796367476.342229
     }
   },
   "control": {
@@ -1953,7 +1953,7 @@
           "pat_engulfing",
           "pat_structure"
         ],
-        "tp_idx": 0,
+        "tp_idx": 1,
         "opened_ts": 1796152152.322937,
         "ts": 1796152151.31131,
         "timeframe": "1h",
@@ -1963,6 +1963,12 @@
             "t": 1796152152.322937,
             "kind": "open",
             "px": 0.663129985332489
+          },
+          {
+            "t": 1796366449.568883,
+            "kind": "TP1",
+            "px": 0.66034484,
+            "pct": 0.42
           }
         ]
       },
@@ -2235,44 +2241,6 @@
         ]
       },
       {
-        "symbol": "AUDUSD",
-        "side": "LONG",
-        "strategy": "confluence",
-        "entry": 0.6628223061561584,
-        "sl": 0.66017102,
-        "tp_levels": [
-          0.66560616,
-          0.66759463,
-          0.66958309,
-          0.67077617
-        ],
-        "tp_sizes": [
-          0.25,
-          0.25,
-          0.2,
-          0.3
-        ],
-        "reasons": [
-          "confluence_4",
-          "rsi",
-          "macd",
-          "stoch",
-          "sentiment"
-        ],
-        "tp_idx": 0,
-        "opened_ts": 1796324697.3746738,
-        "ts": 1796324696.360624,
-        "timeframe": "1h",
-        "msg_id": 3556,
-        "updates": [
-          {
-            "t": 1796324697.3746738,
-            "kind": "open",
-            "px": 0.6628223061561584
-          }
-        ]
-      },
-      {
         "symbol": "BTCUSD",
         "side": "SHORT",
         "strategy": "confluence",
@@ -2353,6 +2321,55 @@
       }
     ],
     "closed": [
+      {
+        "symbol": "AUDUSD",
+        "side": "LONG",
+        "strategy": "confluence",
+        "entry": 0.6628223061561584,
+        "sl": 0.66017102,
+        "tp_levels": [
+          0.66560616,
+          0.66759463,
+          0.66958309,
+          0.67077617
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_4",
+          "rsi",
+          "macd",
+          "stoch",
+          "sentiment"
+        ],
+        "tp_idx": 0,
+        "opened_ts": 1796324697.3746738,
+        "ts": 1796324696.360624,
+        "timeframe": "1h",
+        "msg_id": 3556,
+        "updates": [
+          {
+            "t": 1796324697.3746738,
+            "kind": "open",
+            "px": 0.6628223061561584
+          },
+          {
+            "t": 1796366450.467576,
+            "kind": "SL",
+            "px": 0.66017102,
+            "pct": -0.4
+          }
+        ],
+        "exit": 0.66017102,
+        "reason": "SL",
+        "pct": -0.4,
+        "r_multiple": -1.0,
+        "closed_ts": 1796366450.467606
+      },
       {
         "symbol": "XAGUSD",
         "side": "LONG",
@@ -3701,56 +3718,6 @@
         "pct": 1.2,
         "r_multiple": 3.0,
         "closed_ts": 1796137761.212814
-      },
-      {
-        "symbol": "EURUSD",
-        "side": "LONG",
-        "strategy": "confluence",
-        "entry": 1.0917030572891235,
-        "sl": 1.08733625,
-        "tp_levels": [
-          1.09628821,
-          1.09956332,
-          1.10283843,
-          1.10480349
-        ],
-        "tp_sizes": [
-          0.25,
-          0.25,
-          0.2,
-          0.3
-        ],
-        "reasons": [
-          "confluence_5",
-          "rsi",
-          "macd",
-          "supertrend",
-          "pat_structure",
-          "sentiment"
-        ],
-        "tp_idx": 0,
-        "opened_ts": 1796116432.311083,
-        "ts": 1796116313.6041322,
-        "timeframe": "1h",
-        "msg_id": 3478,
-        "updates": [
-          {
-            "t": 1796116432.311085,
-            "kind": "open",
-            "px": 1.0917030572891235
-          },
-          {
-            "t": 1796137636.283849,
-            "kind": "SL",
-            "px": 1.08733625,
-            "pct": -0.4
-          }
-        ],
-        "exit": 1.08733625,
-        "reason": "SL",
-        "pct": -0.4,
-        "r_multiple": -1.0,
-        "closed_ts": 1796137636.2838771
       }
     ]
   },
@@ -3761,6 +3728,11 @@
       "bias": 1
     },
     "news": [
+      {
+        "title": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
+        "source": "CoinDesk",
+        "ts": 0
+      },
       {
         "title": "Nearly 7 million bitcoin face a quantum threat. Here\u2019s what a cryptography break could mean",
         "source": "CoinDesk",
@@ -3785,22 +3757,17 @@
         "title": "CFTC proposes new protections for retail investors as it embraces prediction markets",
         "source": "CoinDesk",
         "ts": 0
-      },
-      {
-        "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
-        "source": "CoinDesk",
-        "ts": 0
       }
     ],
     "fx_rates": {
-      "XAUUSD": 3667.8999,
-      "XAGUSD": 43.45,
-      "EURUSD": 1.08108,
-      "GBPUSD": 1.2948,
-      "USDJPY": 160.868,
-      "AUDUSD": 0.6592,
-      "NZDUSD": 0.53868,
-      "US100": 27009.5
+      "XAUUSD": 3670.80005,
+      "XAGUSD": 43.595,
+      "EURUSD": 1.08085,
+      "GBPUSD": 1.29443,
+      "USDJPY": 160.832,
+      "AUDUSD": 0.65872,
+      "NZDUSD": 0.53853,
+      "US100": 27080.75
     },
     "period_stats": {
       "day": {
@@ -3825,10 +3792,10 @@
   },
   "challenge": {
     "start": 1000.0,
-    "balance": 1513.08,
+    "balance": 1507.03,
     "currency": "$",
-    "total_return_pct": 51.31,
-    "closed": 943,
+    "total_return_pct": 50.7,
+    "closed": 944,
     "wins": 233,
     "peak": 2838.55
   }
