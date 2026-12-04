@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1796396675.29289,
+  "updated_ts": 1796398434.010221,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 1,
+      "loop_n": 2,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1796396675.2925959
+      "heartbeat_ts": 1796398434.0070138
     }
   },
   "control": {
@@ -49,11 +49,13 @@
     "net_pnl": -691.82
   },
   "stats": {
-    "signals": 0,
+    "signals": 4,
     "entries": 0,
     "closes": 0,
     "updates": 0,
-    "rejections": {},
+    "rejections": {
+      "max_drawdown:0.151>=0.15": 2
+    },
     "wins": 0,
     "losses": 0
   },
@@ -63,8 +65,8 @@
     "usdt": null,
     "coins": [],
     "prices": {
-      "BTC/USDT": 0.0,
-      "ETH/USDT": 0.0
+      "BTC/USDT": 51008.8,
+      "ETH/USDT": 1570.88
     }
   },
   "open_positions": [],
@@ -3697,6 +3699,11 @@
     },
     "news": [
       {
+        "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
+        "source": "CoinDesk",
+        "ts": 0
+      },
+      {
         "title": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
         "source": "CoinDesk",
         "ts": 0
@@ -3720,22 +3727,17 @@
         "title": "Ark buys the market slump with biggest Coinbase, Circle purchases in months",
         "source": "CoinDesk",
         "ts": 0
-      },
-      {
-        "title": "Live updates: Bitcoin holds near multi-year lows as quantum threat remains in focus",
-        "source": "CoinDesk",
-        "ts": 0
       }
     ],
     "fx_rates": {
-      "XAUUSD": 3757.5,
-      "XAGUSD": 45.58,
-      "EURUSD": 1.08401,
-      "GBPUSD": 1.30007,
-      "USDJPY": 160.46899,
-      "AUDUSD": 0.6592,
-      "NZDUSD": 0.53865,
-      "US100": 27110.5
+      "XAUUSD": 3738.6001,
+      "XAGUSD": 45.265,
+      "EURUSD": 1.08366,
+      "GBPUSD": 1.29953,
+      "USDJPY": 160.53799,
+      "AUDUSD": 0.65894,
+      "NZDUSD": 0.5383,
+      "US100": 26931.25
     },
     "period_stats": {
       "day": {
