@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1796580631.9599,
+  "updated_ts": 1796580698.1420338,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 84,
+      "loop_n": 85,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1796580631.959123
+      "heartbeat_ts": 1796580698.1416802
     }
   },
   "control": {
@@ -2513,6 +2513,45 @@
             "px": 46677.94140625
           }
         ]
+      },
+      {
+        "symbol": "BTCUSD",
+        "side": "SHORT",
+        "strategy": "confluence",
+        "entry": 46365.078125,
+        "sl": 48549.77741705,
+        "tp_levels": [
+          44071.14386835,
+          42432.61939932,
+          40794.09493028,
+          39810.98024886
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_5",
+          "ema_trend",
+          "adx_strong",
+          "stoch",
+          "pat_pin_bar",
+          "pat_hammer"
+        ],
+        "tp_idx": 0,
+        "opened_ts": 1796580698.135672,
+        "ts": 1796580696.979892,
+        "timeframe": "1h",
+        "msg_id": 3618,
+        "updates": [
+          {
+            "t": 1796580698.135674,
+            "kind": "open",
+            "px": 46365.078125
+          }
+        ]
       }
     ],
     "closed": [
@@ -3977,7 +4016,7 @@
     },
     "news": [
       {
-        "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse this week",
+        "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
         "source": "CoinDesk",
         "ts": 0
       },
