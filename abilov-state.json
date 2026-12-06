@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1796535574.052116,
+  "updated_ts": 1796558253.3623512,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 1,
+      "loop_n": 0,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1796535574.051806
+      "heartbeat_ts": 1796558253.362171
     }
   },
   "control": {
@@ -49,13 +49,11 @@
     "net_pnl": -691.82
   },
   "stats": {
-    "signals": 3,
+    "signals": 0,
     "entries": 0,
     "closes": 0,
     "updates": 0,
-    "rejections": {
-      "max_drawdown:0.151>=0.15": 2
-    },
+    "rejections": {},
     "wins": 0,
     "losses": 0
   },
@@ -65,8 +63,8 @@
     "usdt": null,
     "coins": [],
     "prices": {
-      "BTC/USDT": 43253.8,
-      "ETH/USDT": 1389.82
+      "BTC/USDT": 0.0,
+      "ETH/USDT": 0.0
     }
   },
   "open_positions": [],
@@ -2537,6 +2535,45 @@
             "kind": "TP2",
             "px": 41303.99,
             "pct": 9.0
+          }
+        ]
+      },
+      {
+        "symbol": "ETHUSD",
+        "side": "LONG",
+        "strategy": "confluence",
+        "entry": 1393.72998046875,
+        "sl": 1324.04348145,
+        "tp_levels": [
+          1466.90080444,
+          1519.16567871,
+          1571.43055298,
+          1602.78947754
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_5",
+          "rsi",
+          "macd",
+          "pat_engulfing",
+          "pat_structure",
+          "sentiment"
+        ],
+        "tp_idx": 0,
+        "opened_ts": 1796539654.166728,
+        "ts": 1796538747.705899,
+        "timeframe": "1h",
+        "msg_id": 3612,
+        "updates": [
+          {
+            "t": 1796539654.166729,
+            "kind": "open",
+            "px": 1393.72998046875
           }
         ]
       }
