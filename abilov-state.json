@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1796638751.420744,
+  "updated_ts": 1796640533.886504,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -11,7 +11,7 @@
       "loop_n": 2,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1796638751.4203362
+      "heartbeat_ts": 1796640533.8860538
     }
   },
   "control": {
@@ -2474,6 +2474,44 @@
             "px": 7300.5
           }
         ]
+      },
+      {
+        "symbol": "USOIL",
+        "side": "LONG",
+        "strategy": "confluence",
+        "entry": 83.63999938964844,
+        "sl": 82.29356352,
+        "tp_levels": [
+          85.05375706,
+          86.06358396,
+          87.07341086,
+          87.67930701
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_4",
+          "macd",
+          "supertrend",
+          "pat_structure",
+          "sentiment"
+        ],
+        "tp_idx": 0,
+        "opened_ts": 1796640533.8804228,
+        "ts": 1796640533.232176,
+        "timeframe": "1h",
+        "msg_id": 3630,
+        "updates": [
+          {
+            "t": 1796640533.880426,
+            "kind": "open",
+            "px": 83.63999938964844
+          }
+        ]
       }
     ],
     "closed": [
@@ -3928,6 +3966,11 @@
     },
     "news": [
       {
+        "title": "BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week",
+        "source": "Cointelegraph",
+        "ts": 0
+      },
+      {
         "title": "UK targets near-final tokenized securities framework by mid-2028",
         "source": "Cointelegraph",
         "ts": 0
@@ -3951,22 +3994,17 @@
         "title": "Cryptography behind Tornado Cash can \u2018no longer be trusted,\u2019 EF says",
         "source": "Cointelegraph",
         "ts": 0
-      },
-      {
-        "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler\u2019s Digest",
-        "source": "Cointelegraph",
-        "ts": 0
       }
     ],
     "fx_rates": {
-      "XAUUSD": 3804.8999,
-      "XAGUSD": 46.025,
-      "EURUSD": 1.08578,
-      "GBPUSD": 1.29988,
-      "USDJPY": 0.0,
-      "AUDUSD": 0.66015,
-      "NZDUSD": 0.54031,
-      "US100": 26863.25
+      "XAUUSD": 3795.5,
+      "XAGUSD": 45.855,
+      "EURUSD": 1.08648,
+      "GBPUSD": 1.29958,
+      "USDJPY": 160.383,
+      "AUDUSD": 0.66033,
+      "NZDUSD": 0.54039,
+      "US100": 26774.5
     },
     "period_stats": {
       "day": {
