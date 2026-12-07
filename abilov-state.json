@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1796640533.886504,
+  "updated_ts": 1796652591.729015,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 2,
+      "loop_n": 3,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1796640533.8860538
+      "heartbeat_ts": 1796652591.728516
     }
   },
   "control": {
@@ -49,12 +49,12 @@
     "net_pnl": -691.82
   },
   "stats": {
-    "signals": 4,
+    "signals": 8,
     "entries": 0,
     "closes": 0,
     "updates": 0,
     "rejections": {
-      "max_drawdown:0.151>=0.15": 2
+      "max_drawdown:0.151>=0.15": 6
     },
     "wins": 0,
     "losses": 0
@@ -65,8 +65,8 @@
     "usdt": null,
     "coins": [],
     "prices": {
-      "BTC/USDT": 47229.6,
-      "ETH/USDT": 1499.04
+      "BTC/USDT": 47262.8,
+      "ETH/USDT": 1443.2
     }
   },
   "open_positions": [],
@@ -2512,6 +2512,44 @@
             "px": 83.63999938964844
           }
         ]
+      },
+      {
+        "symbol": "USOIL",
+        "side": "SHORT",
+        "strategy": "confluence",
+        "entry": 83.47000122070312,
+        "sl": 84.86451975,
+        "tp_levels": [
+          82.00575676,
+          80.95986786,
+          79.91397897,
+          79.28644563
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_4",
+          "ema_trend",
+          "rsi",
+          "macd",
+          "supertrend"
+        ],
+        "tp_idx": 0,
+        "opened_ts": 1796652591.719934,
+        "ts": 1796652591.030171,
+        "timeframe": "1h",
+        "msg_id": 3631,
+        "updates": [
+          {
+            "t": 1796652591.719934,
+            "kind": "open",
+            "px": 83.47000122070312
+          }
+        ]
       }
     ],
     "closed": [
@@ -3966,6 +4004,26 @@
     },
     "news": [
       {
+        "title": "UK to extend digital securities sandbox to 2032 under Project Athena",
+        "source": "Cointelegraph",
+        "ts": 0
+      },
+      {
+        "title": "Strategy buys 500 Bitcoin despite $24B in unrealized losses",
+        "source": "Cointelegraph",
+        "ts": 0
+      },
+      {
+        "title": "Bitcoin\u2019s AI security risks are harder to predict than quantum threats",
+        "source": "Cointelegraph",
+        "ts": 0
+      },
+      {
+        "title": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M",
+        "source": "Cointelegraph",
+        "ts": 0
+      },
+      {
         "title": "BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week",
         "source": "Cointelegraph",
         "ts": 0
@@ -3974,37 +4032,17 @@
         "title": "UK targets near-final tokenized securities framework by mid-2028",
         "source": "Cointelegraph",
         "ts": 0
-      },
-      {
-        "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
-        "source": "Cointelegraph",
-        "ts": 0
-      },
-      {
-        "title": "BN254 explained: What Ethereum\u2019s warning means for crypto",
-        "source": "Cointelegraph",
-        "ts": 0
-      },
-      {
-        "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
-        "source": "Cointelegraph",
-        "ts": 0
-      },
-      {
-        "title": "Cryptography behind Tornado Cash can \u2018no longer be trusted,\u2019 EF says",
-        "source": "Cointelegraph",
-        "ts": 0
       }
     ],
     "fx_rates": {
-      "XAUUSD": 3795.5,
-      "XAGUSD": 45.855,
-      "EURUSD": 1.08648,
-      "GBPUSD": 1.29958,
-      "USDJPY": 160.383,
-      "AUDUSD": 0.66033,
-      "NZDUSD": 0.54039,
-      "US100": 26774.5
+      "XAUUSD": 3781.80005,
+      "XAGUSD": 45.225,
+      "EURUSD": 1.08672,
+      "GBPUSD": 1.29865,
+      "USDJPY": 160.433,
+      "AUDUSD": 0.65907,
+      "NZDUSD": 0.53978,
+      "US100": 26590.0
     },
     "period_stats": {
       "day": {
