@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1796621917.9791,
+  "updated_ts": 1796627866.021539,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 0,
+      "loop_n": 1,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1796621917.8205922
+      "heartbeat_ts": 1796627866.020979
     }
   },
   "control": {
@@ -49,11 +49,13 @@
     "net_pnl": -691.82
   },
   "stats": {
-    "signals": 0,
+    "signals": 4,
     "entries": 0,
     "closes": 0,
     "updates": 0,
-    "rejections": {},
+    "rejections": {
+      "max_drawdown:0.151>=0.15": 2
+    },
     "wins": 0,
     "losses": 0
   },
@@ -63,8 +65,8 @@
     "usdt": null,
     "coins": [],
     "prices": {
-      "BTC/USDT": 0.0,
-      "ETH/USDT": 0.0
+      "BTC/USDT": 46961.3,
+      "ETH/USDT": 1484.19
     }
   },
   "open_positions": [],
@@ -2472,7 +2474,9 @@
             "px": 46365.078125
           }
         ]
-      },
+      }
+    ],
+    "closed": [
       {
         "symbol": "ETHUSD",
         "side": "SHORT",
@@ -2509,11 +2513,20 @@
             "t": 1796605144.211023,
             "kind": "open",
             "px": 1429.3199462890625
+          },
+          {
+            "t": 1796625893.840904,
+            "kind": "SL",
+            "px": 1487.42345522,
+            "pct": -4.07
           }
-        ]
-      }
-    ],
-    "closed": [
+        ],
+        "exit": 1487.42345522,
+        "reason": "SL",
+        "pct": -4.065,
+        "r_multiple": -1.0,
+        "closed_ts": 1796625893.84092
+      },
       {
         "symbol": "USOIL",
         "side": "SHORT",
@@ -3909,62 +3922,6 @@
         "pct": -2.434,
         "r_multiple": -1.0,
         "closed_ts": 1796276022.617056
-      },
-      {
-        "symbol": "BTCUSD",
-        "side": "LONG",
-        "strategy": "confluence",
-        "entry": 59455.26171875,
-        "sl": 58078.28211812,
-        "tp_levels": [
-          60901.09029942,
-          61933.82499989,
-          62966.55970037,
-          63586.20052065
-        ],
-        "tp_sizes": [
-          0.25,
-          0.25,
-          0.2,
-          0.3
-        ],
-        "reasons": [
-          "confluence_5",
-          "rsi",
-          "macd",
-          "pat_pin_bar",
-          "pat_hammer",
-          "sentiment"
-        ],
-        "tp_idx": 1,
-        "opened_ts": 1796084091.679274,
-        "ts": 1796084090.747069,
-        "timeframe": "1h",
-        "msg_id": 3470,
-        "updates": [
-          {
-            "t": 1796084091.679274,
-            "kind": "open",
-            "px": 59455.26171875
-          },
-          {
-            "t": 1796123603.8401222,
-            "kind": "TP1",
-            "px": 60901.09029942,
-            "pct": 2.43
-          },
-          {
-            "t": 1796275898.110631,
-            "kind": "SL",
-            "px": 58078.28211812,
-            "pct": -2.32
-          }
-        ],
-        "exit": 58078.28211812,
-        "reason": "SL",
-        "pct": -2.316,
-        "r_multiple": -1.0,
-        "closed_ts": 1796275898.110643
       }
     ]
   },
@@ -3975,6 +3932,11 @@
       "bias": 1
     },
     "news": [
+      {
+        "title": "BN254 explained: What Ethereum\u2019s warning means for crypto",
+        "source": "Cointelegraph",
+        "ts": 0
+      },
       {
         "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
         "source": "Cointelegraph",
@@ -3999,22 +3961,17 @@
         "title": "Payward wins conditional OCC approval for US national trust bank",
         "source": "Cointelegraph",
         "ts": 0
-      },
-      {
-        "title": "France\u2019s DeFi liability proposal could leave platforms paying",
-        "source": "Cointelegraph",
-        "ts": 0
       }
     ],
     "fx_rates": {
-      "XAUUSD": 3788.8999,
-      "XAGUSD": 45.86,
-      "EURUSD": 1.0826,
-      "GBPUSD": 1.29879,
-      "USDJPY": 160.798,
-      "AUDUSD": 0.65846,
-      "NZDUSD": 0.5381,
-      "US100": 26753.75
+      "XAUUSD": 3794.0,
+      "XAGUSD": 46.0,
+      "EURUSD": 1.08319,
+      "GBPUSD": 1.29926,
+      "USDJPY": 160.741,
+      "AUDUSD": 0.65946,
+      "NZDUSD": 0.53911,
+      "US100": 26838.25
     },
     "period_stats": {
       "day": {
@@ -4039,10 +3996,10 @@
   },
   "challenge": {
     "start": 1000.0,
-    "balance": 1935.99,
+    "balance": 1857.29,
     "currency": "$",
-    "total_return_pct": 93.6,
-    "closed": 955,
+    "total_return_pct": 85.73,
+    "closed": 956,
     "wins": 238,
     "peak": 2838.55
   }
