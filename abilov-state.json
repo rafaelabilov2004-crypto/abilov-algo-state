@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1796634997.7149131,
+  "updated_ts": 1796638751.420744,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 0,
+      "loop_n": 2,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1796634997.714655
+      "heartbeat_ts": 1796638751.4203362
     }
   },
   "control": {
@@ -49,11 +49,13 @@
     "net_pnl": -691.82
   },
   "stats": {
-    "signals": 0,
+    "signals": 4,
     "entries": 0,
     "closes": 0,
     "updates": 0,
-    "rejections": {},
+    "rejections": {
+      "max_drawdown:0.151>=0.15": 2
+    },
     "wins": 0,
     "losses": 0
   },
@@ -63,8 +65,8 @@
     "usdt": null,
     "coins": [],
     "prices": {
-      "BTC/USDT": 0.0,
-      "ETH/USDT": 0.0
+      "BTC/USDT": 47229.6,
+      "ETH/USDT": 1499.04
     }
   },
   "open_positions": [],
@@ -2435,6 +2437,47 @@
         ]
       },
       {
+        "symbol": "US500",
+        "side": "SHORT",
+        "strategy": "confluence",
+        "entry": 7300.5,
+        "sl": 7355.06270967,
+        "tp_levels": [
+          7243.20915485,
+          7202.28712259,
+          7161.36509034,
+          7136.81187099
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_5",
+          "ema_trend",
+          "adx_strong",
+          "rsi",
+          "vol_expansion",
+          "supertrend"
+        ],
+        "tp_idx": 0,
+        "opened_ts": 1796635008.456479,
+        "ts": 1796635007.329612,
+        "timeframe": "1h",
+        "msg_id": 3629,
+        "updates": [
+          {
+            "t": 1796635008.456482,
+            "kind": "open",
+            "px": 7300.5
+          }
+        ]
+      }
+    ],
+    "closed": [
+      {
         "symbol": "BTCUSD",
         "side": "SHORT",
         "strategy": "confluence",
@@ -2470,11 +2513,20 @@
             "t": 1796580698.135674,
             "kind": "open",
             "px": 46365.078125
+          },
+          {
+            "t": 1796635006.344782,
+            "kind": "SL",
+            "px": 48549.77741705,
+            "pct": -4.71
           }
-        ]
-      }
-    ],
-    "closed": [
+        ],
+        "exit": 48549.77741705,
+        "reason": "SL",
+        "pct": -4.712,
+        "r_multiple": -1.0,
+        "closed_ts": 1796635006.3448
+      },
       {
         "symbol": "ETHUSD",
         "side": "SHORT",
@@ -3865,61 +3917,6 @@
         "pct": 6.086,
         "r_multiple": 3.0,
         "closed_ts": 1796278690.6925042
-      },
-      {
-        "symbol": "ETHUSD",
-        "side": "LONG",
-        "strategy": "confluence",
-        "entry": 1657.6800537109375,
-        "sl": 1617.33453152,
-        "tp_levels": [
-          1700.04285201,
-          1730.30199366,
-          1760.5611353,
-          1778.71662029
-        ],
-        "tp_sizes": [
-          0.25,
-          0.25,
-          0.2,
-          0.3
-        ],
-        "reasons": [
-          "confluence_4",
-          "rsi",
-          "macd",
-          "stoch",
-          "sentiment"
-        ],
-        "tp_idx": 1,
-        "opened_ts": 1796079647.52322,
-        "ts": 1796079646.709972,
-        "timeframe": "1h",
-        "msg_id": 3469,
-        "updates": [
-          {
-            "t": 1796079647.523221,
-            "kind": "open",
-            "px": 1657.6800537109375
-          },
-          {
-            "t": 1796095614.578812,
-            "kind": "TP1",
-            "px": 1700.04285201,
-            "pct": 2.56
-          },
-          {
-            "t": 1796276022.6170409,
-            "kind": "SL",
-            "px": 1617.33453152,
-            "pct": -2.43
-          }
-        ],
-        "exit": 1617.33453152,
-        "reason": "SL",
-        "pct": -2.434,
-        "r_multiple": -1.0,
-        "closed_ts": 1796276022.617056
       }
     ]
   },
@@ -3930,6 +3927,11 @@
       "bias": 1
     },
     "news": [
+      {
+        "title": "UK targets near-final tokenized securities framework by mid-2028",
+        "source": "Cointelegraph",
+        "ts": 0
+      },
       {
         "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
         "source": "Cointelegraph",
@@ -3954,22 +3956,17 @@
         "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler\u2019s Digest",
         "source": "Cointelegraph",
         "ts": 0
-      },
-      {
-        "title": "Here\u2019s what happened in crypto today",
-        "source": "Cointelegraph",
-        "ts": 0
       }
     ],
     "fx_rates": {
-      "XAUUSD": 3818.30005,
-      "XAGUSD": 46.28,
-      "EURUSD": 1.08589,
-      "GBPUSD": 1.30137,
-      "USDJPY": 160.505,
-      "AUDUSD": 0.6605,
-      "NZDUSD": 0.54013,
-      "US100": 26842.25
+      "XAUUSD": 3804.8999,
+      "XAGUSD": 46.025,
+      "EURUSD": 1.08578,
+      "GBPUSD": 1.29988,
+      "USDJPY": 0.0,
+      "AUDUSD": 0.66015,
+      "NZDUSD": 0.54031,
+      "US100": 26863.25
     },
     "period_stats": {
       "day": {
@@ -3994,10 +3991,10 @@
   },
   "challenge": {
     "start": 1000.0,
-    "balance": 1857.29,
+    "balance": 1769.78,
     "currency": "$",
-    "total_return_pct": 85.73,
-    "closed": 956,
+    "total_return_pct": 76.98,
+    "closed": 957,
     "wins": 238,
     "peak": 2838.55
   }
