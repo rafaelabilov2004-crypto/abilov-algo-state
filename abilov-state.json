@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1796689658.6415942,
+  "updated_ts": 1796689729.1871018,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 0,
+      "loop_n": 2,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1796689658.641386
+      "heartbeat_ts": 1796689729.186374
     }
   },
   "control": {
@@ -1637,58 +1637,6 @@
         ]
       },
       {
-        "symbol": "USDJPY",
-        "side": "LONG",
-        "strategy": "confluence",
-        "entry": 160.20399475097656,
-        "sl": 159.56317877,
-        "tp_levels": [
-          160.87685153,
-          161.35746351,
-          161.8380755,
-          162.12644269
-        ],
-        "tp_sizes": [
-          0.25,
-          0.25,
-          0.2,
-          0.3
-        ],
-        "reasons": [
-          "confluence_7",
-          "ema_trend",
-          "rsi",
-          "macd",
-          "donchian",
-          "supertrend",
-          "pat_structure"
-        ],
-        "tp_idx": 2,
-        "opened_ts": 1796139712.136095,
-        "ts": 1796139711.469331,
-        "timeframe": "1h",
-        "msg_id": 3498,
-        "updates": [
-          {
-            "t": 1796139712.136095,
-            "kind": "open",
-            "px": 160.20399475097656
-          },
-          {
-            "t": 1796154463.39925,
-            "kind": "TP1",
-            "px": 160.87685153,
-            "pct": 0.42
-          },
-          {
-            "t": 1796205762.438273,
-            "kind": "TP2",
-            "px": 161.35746351,
-            "pct": 0.72
-          }
-        ]
-      },
-      {
         "symbol": "AUDUSD",
         "side": "SHORT",
         "strategy": "confluence",
@@ -2576,6 +2524,69 @@
       }
     ],
     "closed": [
+      {
+        "symbol": "USDJPY",
+        "side": "LONG",
+        "strategy": "confluence",
+        "entry": 160.20399475097656,
+        "sl": 159.56317877,
+        "tp_levels": [
+          160.87685153,
+          161.35746351,
+          161.8380755,
+          162.12644269
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_7",
+          "ema_trend",
+          "rsi",
+          "macd",
+          "donchian",
+          "supertrend",
+          "pat_structure"
+        ],
+        "tp_idx": 2,
+        "opened_ts": 1796139712.136095,
+        "ts": 1796139711.469331,
+        "timeframe": "1h",
+        "msg_id": 3498,
+        "updates": [
+          {
+            "t": 1796139712.136095,
+            "kind": "open",
+            "px": 160.20399475097656
+          },
+          {
+            "t": 1796154463.39925,
+            "kind": "TP1",
+            "px": 160.87685153,
+            "pct": 0.42
+          },
+          {
+            "t": 1796205762.438273,
+            "kind": "TP2",
+            "px": 161.35746351,
+            "pct": 0.72
+          },
+          {
+            "t": 1796689667.2206259,
+            "kind": "BE",
+            "px": 160.20399475097656,
+            "pct": 0.0
+          }
+        ],
+        "exit": 160.20399475097656,
+        "reason": "BE",
+        "pct": 0.0,
+        "r_multiple": 0.0,
+        "closed_ts": 1796689667.220638
+      },
       {
         "symbol": "USOIL",
         "side": "LONG",
@@ -3970,57 +3981,6 @@
         "pct": -4.317,
         "r_multiple": -1.0,
         "closed_ts": 1796332934.87977
-      },
-      {
-        "symbol": "ETHUSD",
-        "side": "SHORT",
-        "strategy": "confluence",
-        "entry": 1516.260009765625,
-        "sl": 1571.92917524,
-        "tp_levels": [
-          1457.80738602,
-          1416.05551191,
-          1374.30363781,
-          1349.25251334
-        ],
-        "tp_sizes": [
-          0.25,
-          0.25,
-          0.2,
-          0.3
-        ],
-        "reasons": [
-          "confluence_7",
-          "ema_trend",
-          "adx_strong",
-          "macd",
-          "donchian",
-          "vol_expansion",
-          "supertrend"
-        ],
-        "tp_idx": 0,
-        "opened_ts": 1796291643.210849,
-        "ts": 1796291642.501785,
-        "timeframe": "1h",
-        "msg_id": 3544,
-        "updates": [
-          {
-            "t": 1796291643.210851,
-            "kind": "open",
-            "px": 1516.260009765625
-          },
-          {
-            "t": 1796324183.60354,
-            "kind": "SL",
-            "px": 1571.92917524,
-            "pct": -3.67
-          }
-        ],
-        "exit": 1571.92917524,
-        "reason": "SL",
-        "pct": -3.671,
-        "r_multiple": -1.0,
-        "closed_ts": 1796324183.603551
       }
     ]
   },
@@ -4098,7 +4058,7 @@
     "balance": 2168.5,
     "currency": "$",
     "total_return_pct": 116.85,
-    "closed": 962,
+    "closed": 963,
     "wins": 240,
     "peak": 2838.55
   }
