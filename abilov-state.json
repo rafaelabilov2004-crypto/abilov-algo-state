@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1796763310.174888,
+  "updated_ts": 1796767952.562967,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 0,
+      "loop_n": 2,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1796763310.174693
+      "heartbeat_ts": 1796767952.5616581
     }
   },
   "control": {
@@ -49,11 +49,13 @@
     "net_pnl": -691.82
   },
   "stats": {
-    "signals": 0,
+    "signals": 3,
     "entries": 0,
     "closes": 0,
     "updates": 0,
-    "rejections": {},
+    "rejections": {
+      "max_drawdown:0.151>=0.15": 2
+    },
     "wins": 0,
     "losses": 0
   },
@@ -63,8 +65,8 @@
     "usdt": null,
     "coins": [],
     "prices": {
-      "BTC/USDT": 0.0,
-      "ETH/USDT": 0.0
+      "BTC/USDT": 47285.0,
+      "ETH/USDT": 1432.53
     }
   },
   "open_positions": [],
@@ -4119,6 +4121,11 @@
     },
     "news": [
       {
+        "title": "Nexo eyes two crypto exchange deals before year-end as funding tightens",
+        "source": "Cointelegraph",
+        "ts": 0
+      },
+      {
         "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
         "source": "Cointelegraph",
         "ts": 0
@@ -4142,22 +4149,17 @@
         "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
         "source": "Cointelegraph",
         "ts": 0
-      },
-      {
-        "title": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
-        "source": "Cointelegraph",
-        "ts": 0
       }
     ],
     "fx_rates": {
-      "XAUUSD": 3790.3999,
-      "XAGUSD": 45.37,
-      "EURUSD": 1.08684,
-      "GBPUSD": 1.30166,
-      "USDJPY": 160.772,
-      "AUDUSD": 0.65841,
-      "NZDUSD": 0.54165,
-      "US100": 26737.5
+      "XAUUSD": 3783.6001,
+      "XAGUSD": 45.215,
+      "EURUSD": 1.08672,
+      "GBPUSD": 1.30115,
+      "USDJPY": 160.705,
+      "AUDUSD": 0.65772,
+      "NZDUSD": 0.54113,
+      "US100": 26685.25
     },
     "period_stats": {
       "day": {
