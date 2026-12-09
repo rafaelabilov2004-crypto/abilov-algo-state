@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1796845601.1554308,
+  "updated_ts": 1796845669.056418,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 204,
+      "loop_n": 205,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1796845601.154827
+      "heartbeat_ts": 1796845669.056097
     }
   },
   "control": {
@@ -2512,6 +2512,45 @@
             "px": 0.5404821038246155
           }
         ]
+      },
+      {
+        "symbol": "AUDUSD",
+        "side": "LONG",
+        "strategy": "confluence",
+        "entry": 0.6583278179168701,
+        "sl": 0.65569451,
+        "tp_levels": [
+          0.66109279,
+          0.66306778,
+          0.66504276,
+          0.66622775
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_5",
+          "ema_trend",
+          "supertrend",
+          "pat_pin_bar",
+          "pat_hammer",
+          "sentiment"
+        ],
+        "tp_idx": 0,
+        "opened_ts": 1796845669.046935,
+        "ts": 1796845668.068675,
+        "timeframe": "1h",
+        "msg_id": 3692,
+        "updates": [
+          {
+            "t": 1796845669.046936,
+            "kind": "open",
+            "px": 0.6583278179168701
+          }
+        ]
       }
     ],
     "closed": [
@@ -3955,7 +3994,7 @@
     },
     "news": [
       {
-        "title": "Fed raises interest rates by 25 basis points as crypto investors eye 2027 outlook",
+        "title": "Fed raises rates by 25 basis points, projects further hikes in 2027",
         "source": "Cointelegraph",
         "ts": 0
       },
@@ -3986,14 +4025,14 @@
       }
     ],
     "fx_rates": {
-      "XAUUSD": 3771.1001,
-      "XAGUSD": 45.265,
-      "EURUSD": 1.08684,
-      "GBPUSD": 1.30281,
-      "USDJPY": 161.291,
-      "AUDUSD": 0.65824,
-      "NZDUSD": 0.54224,
-      "US100": 26617.75
+      "XAUUSD": 3773.0,
+      "XAGUSD": 45.305,
+      "EURUSD": 1.08672,
+      "GBPUSD": 1.303,
+      "USDJPY": 161.287,
+      "AUDUSD": 0.65833,
+      "NZDUSD": 0.54218,
+      "US100": 26611.75
     },
     "period_stats": {
       "day": {
