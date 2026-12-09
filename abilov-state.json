@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1796843649.6026082,
+  "updated_ts": 1796843716.4179552,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 174,
+      "loop_n": 175,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1796843649.600575
+      "heartbeat_ts": 1796843716.415387
     }
   },
   "control": {
@@ -2417,51 +2417,6 @@
         ]
       },
       {
-        "symbol": "AUDUSD",
-        "side": "LONG",
-        "strategy": "confluence",
-        "entry": 0.6585446000099182,
-        "sl": 0.65591042,
-        "tp_levels": [
-          0.66131049,
-          0.66328612,
-          0.66526175,
-          0.66644714
-        ],
-        "tp_sizes": [
-          0.25,
-          0.25,
-          0.2,
-          0.3
-        ],
-        "reasons": [
-          "confluence_5",
-          "ema_trend",
-          "rsi",
-          "supertrend",
-          "pat_hammer",
-          "sentiment"
-        ],
-        "tp_idx": 1,
-        "opened_ts": 1796817234.947265,
-        "ts": 1796817233.6730711,
-        "timeframe": "1h",
-        "msg_id": 3665,
-        "updates": [
-          {
-            "t": 1796817234.947267,
-            "kind": "open",
-            "px": 0.6585446000099182
-          },
-          {
-            "t": 1796829218.999062,
-            "kind": "TP1",
-            "px": 0.66131049,
-            "pct": 0.42
-          }
-        ]
-      },
-      {
         "symbol": "NVDA",
         "side": "LONG",
         "strategy": "confluence",
@@ -2575,9 +2530,102 @@
             "px": 1.3016934394836426
           }
         ]
+      },
+      {
+        "symbol": "XAUUSD",
+        "side": "SHORT",
+        "strategy": "confluence",
+        "entry": 3766.60009765625,
+        "sl": 3815.3172583,
+        "tp_levels": [
+          3715.44707898,
+          3678.9092085,
+          3642.37133802,
+          3620.44861573
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_3",
+          "rsi",
+          "macd",
+          "supertrend"
+        ],
+        "tp_idx": 0,
+        "opened_ts": 1796843716.409429,
+        "ts": 1796843715.5930738,
+        "timeframe": "1h",
+        "msg_id": 3685,
+        "updates": [
+          {
+            "t": 1796843716.40943,
+            "kind": "open",
+            "px": 3766.60009765625
+          }
+        ]
       }
     ],
     "closed": [
+      {
+        "symbol": "AUDUSD",
+        "side": "LONG",
+        "strategy": "confluence",
+        "entry": 0.6585446000099182,
+        "sl": 0.65591042,
+        "tp_levels": [
+          0.66131049,
+          0.66328612,
+          0.66526175,
+          0.66644714
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_5",
+          "ema_trend",
+          "rsi",
+          "supertrend",
+          "pat_hammer",
+          "sentiment"
+        ],
+        "tp_idx": 1,
+        "opened_ts": 1796817234.947265,
+        "ts": 1796817233.6730711,
+        "timeframe": "1h",
+        "msg_id": 3665,
+        "updates": [
+          {
+            "t": 1796817234.947267,
+            "kind": "open",
+            "px": 0.6585446000099182
+          },
+          {
+            "t": 1796829218.999062,
+            "kind": "TP1",
+            "px": 0.66131049,
+            "pct": 0.42
+          },
+          {
+            "t": 1796843714.8155782,
+            "kind": "SL",
+            "px": 0.65591042,
+            "pct": -0.4
+          }
+        ],
+        "exit": 0.65591042,
+        "reason": "SL",
+        "pct": -0.4,
+        "r_multiple": -1.0,
+        "closed_ts": 1796843714.815603
+      },
       {
         "symbol": "USDJPY",
         "side": "SHORT",
@@ -3970,57 +4018,6 @@
         "pct": 6.545,
         "r_multiple": 3.0,
         "closed_ts": 1796412131.9539049
-      },
-      {
-        "symbol": "XAGUSD",
-        "side": "SHORT",
-        "strategy": "confluence",
-        "entry": 43.44499969482422,
-        "sl": 44.63907894,
-        "tp_levels": [
-          42.19121649,
-          41.29565706,
-          40.40009763,
-          39.86276197
-        ],
-        "tp_sizes": [
-          0.25,
-          0.25,
-          0.2,
-          0.3
-        ],
-        "reasons": [
-          "confluence_7",
-          "ema_trend",
-          "adx_strong",
-          "rsi",
-          "macd",
-          "vol_expansion",
-          "supertrend"
-        ],
-        "tp_idx": 0,
-        "opened_ts": 1796377419.196563,
-        "ts": 1796377418.423797,
-        "timeframe": "1h",
-        "msg_id": 3579,
-        "updates": [
-          {
-            "t": 1796377419.196565,
-            "kind": "open",
-            "px": 43.44499969482422
-          },
-          {
-            "t": 1796396490.6399832,
-            "kind": "SL",
-            "px": 44.63907894,
-            "pct": -2.75
-          }
-        ],
-        "exit": 44.63907894,
-        "reason": "SL",
-        "pct": -2.748,
-        "r_multiple": -1.0,
-        "closed_ts": 1796396490.640011
       }
     ]
   },
@@ -4031,6 +4028,11 @@
       "bias": 1
     },
     "news": [
+      {
+        "title": "Fed raises interest rates by 25 basis points as crypto investors eye 2027 outlook",
+        "source": "Cointelegraph",
+        "ts": 0
+      },
       {
         "title": "Lagarde calls digital euro \u2018much better\u2019 than stablecoins as EU talks advance",
         "source": "Cointelegraph",
@@ -4055,22 +4057,17 @@
         "title": "Polymarket says secured funds and pledges top fundraising target",
         "source": "Cointelegraph",
         "ts": 0
-      },
-      {
-        "title": "Google researchers\u2019 Bitcoin quantum attack scenario needs up to 37 machines",
-        "source": "Cointelegraph",
-        "ts": 0
       }
     ],
     "fx_rates": {
-      "XAUUSD": 3778.0,
-      "XAGUSD": 45.495,
-      "EURUSD": 1.08284,
-      "GBPUSD": 1.29833,
-      "USDJPY": 161.63499,
-      "AUDUSD": 0.65669,
-      "NZDUSD": 0.54031,
-      "US100": 26728.0
+      "XAUUSD": 3766.6001,
+      "XAGUSD": 45.38,
+      "EURUSD": 1.08202,
+      "GBPUSD": 1.29724,
+      "USDJPY": 161.66701,
+      "AUDUSD": 0.65591,
+      "NZDUSD": 0.53975,
+      "US100": 26691.0
     },
     "period_stats": {
       "day": {
@@ -4095,10 +4092,10 @@
   },
   "challenge": {
     "start": 1000.0,
-    "balance": 1877.42,
+    "balance": 1869.91,
     "currency": "$",
-    "total_return_pct": 87.74,
-    "closed": 971,
+    "total_return_pct": 86.99,
+    "closed": 972,
     "wins": 240,
     "peak": 2838.55
   }
