@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1796895715.963205,
+  "updated_ts": 1796900516.4326122,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 3,
+      "loop_n": 0,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1796895715.962802
+      "heartbeat_ts": 1796900516.432343
     }
   },
   "control": {
@@ -49,13 +49,11 @@
     "net_pnl": -691.82
   },
   "stats": {
-    "signals": 8,
+    "signals": 0,
     "entries": 0,
     "closes": 0,
     "updates": 0,
-    "rejections": {
-      "max_drawdown:0.151>=0.15": 7
-    },
+    "rejections": {},
     "wins": 0,
     "losses": 0
   },
@@ -65,8 +63,8 @@
     "usdt": null,
     "coins": [],
     "prices": {
-      "BTC/USDT": 48073.4,
-      "ETH/USDT": 1476.28
+      "BTC/USDT": 0.0,
+      "ETH/USDT": 0.0
     }
   },
   "open_positions": [],
@@ -2453,6 +2451,46 @@
             "px": 1.0856584310531616
           }
         ]
+      },
+      {
+        "symbol": "US500",
+        "side": "SHORT",
+        "strategy": "confluence",
+        "entry": 7211.75,
+        "sl": 7293.80372087,
+        "tp_levels": [
+          7125.59359309,
+          7064.05330244,
+          7002.51301179,
+          6965.5888374
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_7",
+          "ema_trend",
+          "adx_strong",
+          "rsi",
+          "macd",
+          "stoch",
+          "vol_expansion"
+        ],
+        "tp_idx": 0,
+        "opened_ts": 1796895723.7742348,
+        "ts": 1796895722.902008,
+        "timeframe": "1h",
+        "msg_id": 3712,
+        "updates": [
+          {
+            "t": 1796895723.774236,
+            "kind": "open",
+            "px": 7211.75
+          }
+        ]
       }
     ],
     "closed": [
@@ -3825,6 +3863,16 @@
     },
     "news": [
       {
+        "title": "DeepSeek eyes $250B IPO valuation with February filing target: Report",
+        "source": "Cointelegraph",
+        "ts": 0
+      },
+      {
+        "title": "EU Council and Parliament reach agreement on digital euro rules",
+        "source": "Cointelegraph",
+        "ts": 0
+      },
+      {
         "title": "Here\u2019s what happened in crypto today",
         "source": "Cointelegraph",
         "ts": 0
@@ -3843,27 +3891,17 @@
         "title": "Broadridge pilots stock tokenization for employee shareholders",
         "source": "Cointelegraph",
         "ts": 0
-      },
-      {
-        "title": "Fed\u2019s Warsh holds hawkish line as inflation outlook shows signs of relief",
-        "source": "Cointelegraph",
-        "ts": 0
-      },
-      {
-        "title": "Cypherpunk moves to shore up share price with reverse stock split",
-        "source": "Cointelegraph",
-        "ts": 0
       }
     ],
     "fx_rates": {
-      "XAUUSD": 3789.6001,
-      "XAGUSD": 45.305,
-      "EURUSD": 1.08684,
-      "GBPUSD": 1.30305,
-      "USDJPY": 161.10201,
-      "AUDUSD": 0.65798,
-      "NZDUSD": 0.5411,
-      "US100": 26562.25
+      "XAUUSD": 3797.69995,
+      "XAGUSD": 45.535,
+      "EURUSD": 1.08755,
+      "GBPUSD": 1.30334,
+      "USDJPY": 161.14301,
+      "AUDUSD": 0.65894,
+      "NZDUSD": 0.54174,
+      "US100": 26620.25
     },
     "period_stats": {
       "day": {
