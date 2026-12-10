@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1796917858.6343958,
+  "updated_ts": 1796917927.977765,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 181,
+      "loop_n": 182,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1796917858.633674
+      "heartbeat_ts": 1796917927.9770188
     }
   },
   "control": {
@@ -1533,50 +1533,6 @@
         ]
       },
       {
-        "symbol": "GBPUSD",
-        "side": "LONG",
-        "strategy": "confluence",
-        "entry": 1.2995283603668213,
-        "sl": 1.29433025,
-        "tp_levels": [
-          1.30498638,
-          1.30888496,
-          1.31278355,
-          1.3151227
-        ],
-        "tp_sizes": [
-          0.25,
-          0.25,
-          0.2,
-          0.3
-        ],
-        "reasons": [
-          "confluence_4",
-          "rsi",
-          "macd",
-          "supertrend",
-          "sentiment"
-        ],
-        "tp_idx": 1,
-        "opened_ts": 1796398442.392905,
-        "ts": 1796398441.3869739,
-        "timeframe": "1h",
-        "msg_id": 3585,
-        "updates": [
-          {
-            "t": 1796398442.392908,
-            "kind": "open",
-            "px": 1.2995283603668213
-          },
-          {
-            "t": 1796821388.395939,
-            "kind": "TP1",
-            "px": 1.30498638,
-            "pct": 0.42
-          }
-        ]
-      },
-      {
         "symbol": "US100",
         "side": "SHORT",
         "strategy": "confluence",
@@ -2447,6 +2403,61 @@
       }
     ],
     "closed": [
+      {
+        "symbol": "GBPUSD",
+        "side": "LONG",
+        "strategy": "confluence",
+        "entry": 1.2995283603668213,
+        "sl": 1.29433025,
+        "tp_levels": [
+          1.30498638,
+          1.30888496,
+          1.31278355,
+          1.3151227
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_4",
+          "rsi",
+          "macd",
+          "supertrend",
+          "sentiment"
+        ],
+        "tp_idx": 1,
+        "opened_ts": 1796398442.392905,
+        "ts": 1796398441.3869739,
+        "timeframe": "1h",
+        "msg_id": 3585,
+        "updates": [
+          {
+            "t": 1796398442.392908,
+            "kind": "open",
+            "px": 1.2995283603668213
+          },
+          {
+            "t": 1796821388.395939,
+            "kind": "TP1",
+            "px": 1.30498638,
+            "pct": 0.42
+          },
+          {
+            "t": 1796917864.108086,
+            "kind": "SL",
+            "px": 1.29433025,
+            "pct": -0.4
+          }
+        ],
+        "exit": 1.29433025,
+        "reason": "SL",
+        "pct": -0.4,
+        "r_multiple": -1.0,
+        "closed_ts": 1796917864.108107
+      },
       {
         "symbol": "US500",
         "side": "LONG",
@@ -3758,57 +3769,6 @@
         "pct": -0.0,
         "r_multiple": -0.0,
         "closed_ts": 1796820478.135326
-      },
-      {
-        "symbol": "GBPUSD",
-        "side": "SHORT",
-        "strategy": "confluence",
-        "entry": 1.2972019910812378,
-        "sl": 1.3023908,
-        "tp_levels": [
-          1.29175374,
-          1.28786214,
-          1.28397053,
-          1.28163557
-        ],
-        "tp_sizes": [
-          0.25,
-          0.25,
-          0.2,
-          0.3
-        ],
-        "reasons": [
-          "confluence_7",
-          "ema_trend",
-          "adx_strong",
-          "rsi",
-          "macd",
-          "vol_expansion",
-          "supertrend"
-        ],
-        "tp_idx": 0,
-        "opened_ts": 1796281503.1399481,
-        "ts": 1796281501.26993,
-        "timeframe": "1h",
-        "msg_id": 3532,
-        "updates": [
-          {
-            "t": 1796281503.139951,
-            "kind": "open",
-            "px": 1.2972019910812378
-          },
-          {
-            "t": 1796816572.485891,
-            "kind": "SL",
-            "px": 1.3023908,
-            "pct": -0.4
-          }
-        ],
-        "exit": 1.3023908,
-        "reason": "SL",
-        "pct": -0.4,
-        "r_multiple": -1.0,
-        "closed_ts": 1796816572.4859111
       }
     ]
   },
@@ -3883,10 +3843,10 @@
   },
   "challenge": {
     "start": 1000.0,
-    "balance": 1622.67,
+    "balance": 1616.18,
     "currency": "$",
-    "total_return_pct": 62.27,
-    "closed": 990,
+    "total_return_pct": 61.62,
+    "closed": 991,
     "wins": 242,
     "peak": 2838.55
   }
