@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1796886218.313865,
+  "updated_ts": 1796890771.683485,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 1,
+      "loop_n": 2,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1796886218.3135931
+      "heartbeat_ts": 1796890771.683203
     }
   },
   "control": {
@@ -49,12 +49,12 @@
     "net_pnl": -691.82
   },
   "stats": {
-    "signals": 4,
+    "signals": 6,
     "entries": 0,
     "closes": 0,
     "updates": 0,
     "rejections": {
-      "max_drawdown:0.151>=0.15": 2
+      "max_drawdown:0.151>=0.15": 5
     },
     "wins": 0,
     "losses": 0
@@ -65,8 +65,8 @@
     "usdt": null,
     "coins": [],
     "prices": {
-      "BTC/USDT": 48043.6,
-      "ETH/USDT": 1482.36
+      "BTC/USDT": 48070.8,
+      "ETH/USDT": 1483.43
     }
   },
   "open_positions": [],
@@ -2374,6 +2374,46 @@
             "px": 48958.33984375
           }
         ]
+      },
+      {
+        "symbol": "US30",
+        "side": "SHORT",
+        "strategy": "confluence",
+        "entry": 50531.0,
+        "sl": 51005.77717966,
+        "tp_levels": [
+          50032.48396136,
+          49676.40107661,
+          49320.31819187,
+          49106.66846102
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_6",
+          "ema_trend",
+          "adx_strong",
+          "rsi",
+          "macd",
+          "vol_expansion",
+          "supertrend"
+        ],
+        "tp_idx": 0,
+        "opened_ts": 1796886227.0504372,
+        "ts": 1796886225.121006,
+        "timeframe": "1h",
+        "msg_id": 3708,
+        "updates": [
+          {
+            "t": 1796886227.050439,
+            "kind": "open",
+            "px": 50531.0
+          }
+        ]
       }
     ],
     "closed": [
@@ -3777,14 +3817,14 @@
       }
     ],
     "fx_rates": {
-      "XAUUSD": 3803.3999,
-      "XAGUSD": 45.525,
-      "EURUSD": 1.08814,
-      "GBPUSD": 1.30336,
-      "USDJPY": 160.959,
-      "AUDUSD": 0.65898,
-      "NZDUSD": 0.54203,
-      "US100": 26618.5
+      "XAUUSD": 3781.3999,
+      "XAGUSD": 45.185,
+      "EURUSD": 1.08507,
+      "GBPUSD": 1.30083,
+      "USDJPY": 161.116,
+      "AUDUSD": 0.65729,
+      "NZDUSD": 0.54022,
+      "US100": 26602.5
     },
     "period_stats": {
       "day": {
