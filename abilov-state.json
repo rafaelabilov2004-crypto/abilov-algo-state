@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1796961819.147285,
+  "updated_ts": 1796969532.2095711,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 1,
+      "loop_n": 2,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1796961819.1468768
+      "heartbeat_ts": 1796969532.208907
     }
   },
   "control": {
@@ -49,11 +49,13 @@
     "net_pnl": -691.82
   },
   "stats": {
-    "signals": 0,
+    "signals": 4,
     "entries": 0,
     "closes": 0,
     "updates": 0,
-    "rejections": {},
+    "rejections": {
+      "max_drawdown:0.151>=0.15": 2
+    },
     "wins": 0,
     "losses": 0
   },
@@ -63,8 +65,8 @@
     "usdt": null,
     "coins": [],
     "prices": {
-      "BTC/USDT": 0.0,
-      "ETH/USDT": 0.0
+      "BTC/USDT": 46380.1,
+      "ETH/USDT": 1502.46
     }
   },
   "open_positions": [],
@@ -3578,6 +3580,11 @@
     },
     "news": [
       {
+        "title": "Here\u2019s what happened in crypto today",
+        "source": "Cointelegraph",
+        "ts": 0
+      },
+      {
         "title": "Anthropic warns it may be unable to stop AI from deploying itself",
         "source": "Cointelegraph",
         "ts": 0
@@ -3593,7 +3600,7 @@
         "ts": 0
       },
       {
-        "title": "Ledger users warned of potential Bitcoin Taproot security flaw",
+        "title": "Ledger users urged to update devices over Bitcoin Taproot flaw",
         "source": "Cointelegraph",
         "ts": 0
       },
@@ -3601,22 +3608,17 @@
         "title": "Hong Kong\u2019s quantum warning, 7 blockchains already PQAI: Asia Express",
         "source": "Cointelegraph",
         "ts": 0
-      },
-      {
-        "title": "Here\u2019s what happened in crypto today",
-        "source": "Cointelegraph",
-        "ts": 0
       }
     ],
     "fx_rates": {
-      "XAUUSD": 3666.80005,
-      "XAGUSD": 42.64,
-      "EURUSD": 1.07724,
-      "GBPUSD": 1.29027,
-      "USDJPY": 161.61099,
-      "AUDUSD": 0.64927,
-      "NZDUSD": 0.53502,
-      "US100": 25830.25
+      "XAUUSD": 3676.6001,
+      "XAGUSD": 42.88,
+      "EURUSD": 1.07782,
+      "GBPUSD": 1.29077,
+      "USDJPY": 161.535,
+      "AUDUSD": 0.64901,
+      "NZDUSD": 0.53559,
+      "US100": 25797.75
     },
     "period_stats": {
       "day": {
