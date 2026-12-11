@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1797002155.657004,
+  "updated_ts": 1797002221.915691,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 2,
+      "loop_n": 3,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1797002155.6565518
+      "heartbeat_ts": 1797002221.915324
     }
   },
   "control": {
@@ -2195,45 +2195,6 @@
         ]
       },
       {
-        "symbol": "XAGUSD",
-        "side": "LONG",
-        "strategy": "confluence",
-        "entry": 44.209999084472656,
-        "sl": 43.05194822,
-        "tp_levels": [
-          45.42595249,
-          46.29449063,
-          47.16302878,
-          47.68415167
-        ],
-        "tp_sizes": [
-          0.25,
-          0.25,
-          0.2,
-          0.3
-        ],
-        "reasons": [
-          "confluence_5",
-          "rsi",
-          "macd",
-          "supertrend",
-          "pat_structure",
-          "sentiment"
-        ],
-        "tp_idx": 0,
-        "opened_ts": 1796993314.829686,
-        "ts": 1796993314.01941,
-        "timeframe": "1h",
-        "msg_id": 3759,
-        "updates": [
-          {
-            "t": 1796993314.8297,
-            "kind": "open",
-            "px": 44.209999084472656
-          }
-        ]
-      },
-      {
         "symbol": "EURUSD",
         "side": "LONG",
         "strategy": "confluence",
@@ -2479,6 +2440,56 @@
       }
     ],
     "closed": [
+      {
+        "symbol": "XAGUSD",
+        "side": "LONG",
+        "strategy": "confluence",
+        "entry": 44.209999084472656,
+        "sl": 43.05194822,
+        "tp_levels": [
+          45.42595249,
+          46.29449063,
+          47.16302878,
+          47.68415167
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_5",
+          "rsi",
+          "macd",
+          "supertrend",
+          "pat_structure",
+          "sentiment"
+        ],
+        "tp_idx": 0,
+        "opened_ts": 1796993314.829686,
+        "ts": 1796993314.01941,
+        "timeframe": "1h",
+        "msg_id": 3759,
+        "updates": [
+          {
+            "t": 1796993314.8297,
+            "kind": "open",
+            "px": 44.209999084472656
+          },
+          {
+            "t": 1797002219.9727092,
+            "kind": "SL",
+            "px": 43.05194822,
+            "pct": -2.62
+          }
+        ],
+        "exit": 43.05194822,
+        "reason": "SL",
+        "pct": -2.619,
+        "r_multiple": -1.0,
+        "closed_ts": 1797002219.9727218
+      },
       {
         "symbol": "USOIL",
         "side": "SHORT",
@@ -3828,73 +3839,6 @@
         "pct": -0.434,
         "r_multiple": -1.0,
         "closed_ts": 1796846188.970794
-      },
-      {
-        "symbol": "US30",
-        "side": "SHORT",
-        "strategy": "confluence",
-        "entry": 51026.0,
-        "sl": 51268.1575934,
-        "tp_levels": [
-          50771.73452693,
-          50590.11633188,
-          50408.49813682,
-          50299.52721979
-        ],
-        "tp_sizes": [
-          0.25,
-          0.25,
-          0.2,
-          0.3
-        ],
-        "reasons": [
-          "confluence_4",
-          "rsi",
-          "macd",
-          "donchian",
-          "pat_structure"
-        ],
-        "tp_idx": 3,
-        "opened_ts": 1796282145.09824,
-        "ts": 1796282143.850338,
-        "timeframe": "1h",
-        "msg_id": 3534,
-        "updates": [
-          {
-            "t": 1796282145.098241,
-            "kind": "open",
-            "px": 51026.0
-          },
-          {
-            "t": 1796301005.952729,
-            "kind": "TP1",
-            "px": 50771.73452693,
-            "pct": 0.5
-          },
-          {
-            "t": 1796607366.688658,
-            "kind": "TP2",
-            "px": 50590.11633188,
-            "pct": 0.85
-          },
-          {
-            "t": 1796672308.3485582,
-            "kind": "TP3",
-            "px": 50408.49813682,
-            "pct": 1.21
-          },
-          {
-            "t": 1796844494.2395,
-            "kind": "TP4",
-            "px": 50299.52721979,
-            "pct": 1.42
-          }
-        ],
-        "exit": 50299.52721979,
-        "reason": "TP4",
-        "pct": 1.424,
-        "r_multiple": 3.0,
-        "closed_ts": 1796844494.239516
       }
     ]
   },
@@ -3969,10 +3913,10 @@
   },
   "challenge": {
     "start": 1000.0,
-    "balance": 1564.69,
+    "balance": 1523.7,
     "currency": "$",
-    "total_return_pct": 56.47,
-    "closed": 999,
+    "total_return_pct": 52.37,
+    "closed": 1000,
     "wins": 244,
     "peak": 2838.55
   }
