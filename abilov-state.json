@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1796960731.3833659,
+  "updated_ts": 1796961819.147285,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 0,
+      "loop_n": 1,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1796960731.383177
+      "heartbeat_ts": 1796961819.1468768
     }
   },
   "control": {
@@ -1538,57 +1538,6 @@
         ]
       },
       {
-        "symbol": "BTCUSD",
-        "side": "LONG",
-        "strategy": "confluence",
-        "entry": 46677.94140625,
-        "sl": 44344.04433594,
-        "tp_levels": [
-          49128.53333008,
-          50878.95613281,
-          52629.37893555,
-          53679.63261719
-        ],
-        "tp_sizes": [
-          0.25,
-          0.25,
-          0.2,
-          0.3
-        ],
-        "reasons": [
-          "confluence_5",
-          "rsi",
-          "macd",
-          "supertrend",
-          "pat_structure",
-          "sentiment"
-        ],
-        "tp_idx": 2,
-        "opened_ts": 1796563836.115063,
-        "ts": 1796562840.438445,
-        "timeframe": "1h",
-        "msg_id": 3617,
-        "updates": [
-          {
-            "t": 1796563836.1150641,
-            "kind": "open",
-            "px": 46677.94140625
-          },
-          {
-            "t": 1796819964.782469,
-            "kind": "TP1",
-            "px": 49128.53333008,
-            "pct": 5.25
-          },
-          {
-            "t": 1796835092.067441,
-            "kind": "TP2",
-            "px": 50878.95613281,
-            "pct": 9.0
-          }
-        ]
-      },
-      {
         "symbol": "USOIL",
         "side": "SHORT",
         "strategy": "confluence",
@@ -2214,6 +2163,68 @@
       }
     ],
     "closed": [
+      {
+        "symbol": "BTCUSD",
+        "side": "LONG",
+        "strategy": "confluence",
+        "entry": 46677.94140625,
+        "sl": 44344.04433594,
+        "tp_levels": [
+          49128.53333008,
+          50878.95613281,
+          52629.37893555,
+          53679.63261719
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_5",
+          "rsi",
+          "macd",
+          "supertrend",
+          "pat_structure",
+          "sentiment"
+        ],
+        "tp_idx": 2,
+        "opened_ts": 1796563836.115063,
+        "ts": 1796562840.438445,
+        "timeframe": "1h",
+        "msg_id": 3617,
+        "updates": [
+          {
+            "t": 1796563836.1150641,
+            "kind": "open",
+            "px": 46677.94140625
+          },
+          {
+            "t": 1796819964.782469,
+            "kind": "TP1",
+            "px": 49128.53333008,
+            "pct": 5.25
+          },
+          {
+            "t": 1796835092.067441,
+            "kind": "TP2",
+            "px": 50878.95613281,
+            "pct": 9.0
+          },
+          {
+            "t": 1796960822.064611,
+            "kind": "BE",
+            "px": 46677.94140625,
+            "pct": 0.0
+          }
+        ],
+        "exit": 46677.94140625,
+        "reason": "BE",
+        "pct": 0.0,
+        "r_multiple": 0.0,
+        "closed_ts": 1796960822.06463
+      },
       {
         "symbol": "USOIL",
         "side": "LONG",
@@ -3556,57 +3567,6 @@
         "pct": -0.523,
         "r_multiple": -1.0,
         "closed_ts": 1796844365.0604649
-      },
-      {
-        "symbol": "XAUUSD",
-        "side": "LONG",
-        "strategy": "confluence",
-        "entry": 3808.0,
-        "sl": 3748.11399604,
-        "tp_levels": [
-          3870.88030416,
-          3915.79480714,
-          3960.70931011,
-          3987.65801189
-        ],
-        "tp_sizes": [
-          0.25,
-          0.25,
-          0.2,
-          0.3
-        ],
-        "reasons": [
-          "confluence_9",
-          "ema_trend",
-          "adx_strong",
-          "rsi",
-          "macd",
-          "donchian",
-          "vol_expansion"
-        ],
-        "tp_idx": 0,
-        "opened_ts": 1796412142.641123,
-        "ts": 1796412135.047947,
-        "timeframe": "1h",
-        "msg_id": 3595,
-        "updates": [
-          {
-            "t": 1796412142.641124,
-            "kind": "open",
-            "px": 3808.0
-          },
-          {
-            "t": 1796844233.258678,
-            "kind": "SL",
-            "px": 3748.11399604,
-            "pct": -1.57
-          }
-        ],
-        "exit": 3748.11399604,
-        "reason": "SL",
-        "pct": -1.573,
-        "r_multiple": -1.0,
-        "closed_ts": 1796844233.258688
       }
     ]
   },
@@ -3617,6 +3577,11 @@
       "bias": 1
     },
     "news": [
+      {
+        "title": "Anthropic warns it may be unable to stop AI from deploying itself",
+        "source": "Cointelegraph",
+        "ts": 0
+      },
       {
         "title": "Tezos co-founder pitches emergency \u2018rescue keys\u2019 in post-quantum upgrade",
         "source": "Cointelegraph",
@@ -3641,22 +3606,17 @@
         "title": "Here\u2019s what happened in crypto today",
         "source": "Cointelegraph",
         "ts": 0
-      },
-      {
-        "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
-        "source": "Cointelegraph",
-        "ts": 0
       }
     ],
     "fx_rates": {
-      "XAUUSD": 3674.69995,
-      "XAGUSD": 0.0,
-      "EURUSD": 1.07712,
-      "GBPUSD": 1.29019,
-      "USDJPY": 161.601,
-      "AUDUSD": 0.64906,
-      "NZDUSD": 0.53485,
-      "US100": 25893.0
+      "XAUUSD": 3666.80005,
+      "XAGUSD": 42.64,
+      "EURUSD": 1.07724,
+      "GBPUSD": 1.29027,
+      "USDJPY": 161.61099,
+      "AUDUSD": 0.64927,
+      "NZDUSD": 0.53502,
+      "US100": 25830.25
     },
     "period_stats": {
       "day": {
@@ -3684,7 +3644,7 @@
     "balance": 1490.01,
     "currency": "$",
     "total_return_pct": 49.0,
-    "closed": 997,
+    "closed": 998,
     "wins": 243,
     "peak": 2838.55
   }
