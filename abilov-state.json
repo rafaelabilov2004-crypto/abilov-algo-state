@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1796969532.2095711,
+  "updated_ts": 1796974461.346362,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 2,
+      "loop_n": 3,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1796969532.208907
+      "heartbeat_ts": 1796974461.34605
     }
   },
   "control": {
@@ -49,12 +49,12 @@
     "net_pnl": -691.82
   },
   "stats": {
-    "signals": 4,
+    "signals": 8,
     "entries": 0,
     "closes": 0,
     "updates": 0,
     "rejections": {
-      "max_drawdown:0.151>=0.15": 2
+      "max_drawdown:0.151>=0.15": 6
     },
     "wins": 0,
     "losses": 0
@@ -65,8 +65,8 @@
     "usdt": null,
     "coins": [],
     "prices": {
-      "BTC/USDT": 46380.1,
-      "ETH/USDT": 1502.46
+      "BTC/USDT": 44731.0,
+      "ETH/USDT": 1582.4
     }
   },
   "open_positions": [],
@@ -1540,56 +1540,6 @@
         ]
       },
       {
-        "symbol": "USOIL",
-        "side": "SHORT",
-        "strategy": "confluence",
-        "entry": 83.47000122070312,
-        "sl": 84.86451975,
-        "tp_levels": [
-          82.00575676,
-          80.95986786,
-          79.91397897,
-          79.28644563
-        ],
-        "tp_sizes": [
-          0.25,
-          0.25,
-          0.2,
-          0.3
-        ],
-        "reasons": [
-          "confluence_4",
-          "ema_trend",
-          "rsi",
-          "macd",
-          "supertrend"
-        ],
-        "tp_idx": 2,
-        "opened_ts": 1796652591.719934,
-        "ts": 1796652591.030171,
-        "timeframe": "1h",
-        "msg_id": 3631,
-        "updates": [
-          {
-            "t": 1796652591.719934,
-            "kind": "open",
-            "px": 83.47000122070312
-          },
-          {
-            "t": 1796665827.193783,
-            "kind": "TP1",
-            "px": 82.00575676,
-            "pct": 1.75
-          },
-          {
-            "t": 1796692312.760653,
-            "kind": "TP2",
-            "px": 80.95986786,
-            "pct": 3.01
-          }
-        ]
-      },
-      {
         "symbol": "TSLA",
         "side": "SHORT",
         "strategy": "confluence",
@@ -2165,6 +2115,73 @@
       }
     ],
     "closed": [
+      {
+        "symbol": "USOIL",
+        "side": "SHORT",
+        "strategy": "confluence",
+        "entry": 83.47000122070312,
+        "sl": 84.86451975,
+        "tp_levels": [
+          82.00575676,
+          80.95986786,
+          79.91397897,
+          79.28644563
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_4",
+          "ema_trend",
+          "rsi",
+          "macd",
+          "supertrend"
+        ],
+        "tp_idx": 3,
+        "opened_ts": 1796652591.719934,
+        "ts": 1796652591.030171,
+        "timeframe": "1h",
+        "msg_id": 3631,
+        "updates": [
+          {
+            "t": 1796652591.719934,
+            "kind": "open",
+            "px": 83.47000122070312
+          },
+          {
+            "t": 1796665827.193783,
+            "kind": "TP1",
+            "px": 82.00575676,
+            "pct": 1.75
+          },
+          {
+            "t": 1796692312.760653,
+            "kind": "TP2",
+            "px": 80.95986786,
+            "pct": 3.01
+          },
+          {
+            "t": 1796969734.290488,
+            "kind": "TP3",
+            "px": 79.91397897,
+            "pct": 4.26
+          },
+          {
+            "t": 1796969735.0865479,
+            "kind": "TP4",
+            "px": 79.28644563,
+            "pct": 5.01
+          }
+        ],
+        "exit": 79.28644563,
+        "reason": "TP4",
+        "pct": 5.012,
+        "r_multiple": 3.0,
+        "closed_ts": 1796969735.086905
+      },
       {
         "symbol": "BTCUSD",
         "side": "LONG",
@@ -3514,61 +3531,6 @@
         "pct": 1.424,
         "r_multiple": 3.0,
         "closed_ts": 1796844494.239516
-      },
-      {
-        "symbol": "US30",
-        "side": "LONG",
-        "strategy": "confluence",
-        "entry": 50579.0,
-        "sl": 50314.32467721,
-        "tp_levels": [
-          50856.90908893,
-          51055.41558103,
-          51253.92207313,
-          51373.02596838
-        ],
-        "tp_sizes": [
-          0.25,
-          0.25,
-          0.2,
-          0.3
-        ],
-        "reasons": [
-          "confluence_4",
-          "macd",
-          "stoch",
-          "pat_structure",
-          "sentiment"
-        ],
-        "tp_idx": 1,
-        "opened_ts": 1796713897.7297862,
-        "ts": 1796713896.6430368,
-        "timeframe": "1h",
-        "msg_id": 3656,
-        "updates": [
-          {
-            "t": 1796713897.7297878,
-            "kind": "open",
-            "px": 50579.0
-          },
-          {
-            "t": 1796828047.6891189,
-            "kind": "TP1",
-            "px": 50856.90908893,
-            "pct": 0.55
-          },
-          {
-            "t": 1796844365.060448,
-            "kind": "SL",
-            "px": 50314.32467721,
-            "pct": -0.52
-          }
-        ],
-        "exit": 50314.32467721,
-        "reason": "SL",
-        "pct": -0.523,
-        "r_multiple": -1.0,
-        "closed_ts": 1796844365.0604649
       }
     ]
   },
@@ -3611,14 +3573,14 @@
       }
     ],
     "fx_rates": {
-      "XAUUSD": 3676.6001,
-      "XAGUSD": 42.88,
-      "EURUSD": 1.07782,
-      "GBPUSD": 1.29077,
-      "USDJPY": 161.535,
-      "AUDUSD": 0.64901,
-      "NZDUSD": 0.53559,
-      "US100": 25797.75
+      "XAUUSD": 3698.1001,
+      "XAGUSD": 43.23,
+      "EURUSD": 1.08038,
+      "GBPUSD": 1.29391,
+      "USDJPY": 161.28799,
+      "AUDUSD": 0.65168,
+      "NZDUSD": 0.53804,
+      "US100": 25803.75
     },
     "period_stats": {
       "day": {
@@ -3643,11 +3605,11 @@
   },
   "challenge": {
     "start": 1000.0,
-    "balance": 1490.01,
+    "balance": 1564.69,
     "currency": "$",
-    "total_return_pct": 49.0,
-    "closed": 998,
-    "wins": 243,
+    "total_return_pct": 56.47,
+    "closed": 999,
+    "wins": 244,
     "peak": 2838.55
   }
 }
