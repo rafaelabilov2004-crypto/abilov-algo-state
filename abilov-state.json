@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1796974461.346362,
+  "updated_ts": 1796993050.373537,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 3,
+      "loop_n": 0,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1796974461.34605
+      "heartbeat_ts": 1796993050.373308
     }
   },
   "control": {
@@ -49,13 +49,11 @@
     "net_pnl": -691.82
   },
   "stats": {
-    "signals": 8,
+    "signals": 0,
     "entries": 0,
     "closes": 0,
     "updates": 0,
-    "rejections": {
-      "max_drawdown:0.151>=0.15": 6
-    },
+    "rejections": {},
     "wins": 0,
     "losses": 0
   },
@@ -65,8 +63,8 @@
     "usdt": null,
     "coins": [],
     "prices": {
-      "BTC/USDT": 44731.0,
-      "ETH/USDT": 1582.4
+      "BTC/USDT": 0.0,
+      "ETH/USDT": 0.0
     }
   },
   "open_positions": [],
@@ -2112,6 +2110,44 @@
             "pct": 0.82
           }
         ]
+      },
+      {
+        "symbol": "NZDUSD",
+        "side": "LONG",
+        "strategy": "confluence",
+        "entry": 0.5380393862724304,
+        "sl": 0.53573941,
+        "tp_levels": [
+          0.54045436,
+          0.54217935,
+          0.54390433,
+          0.54493932
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_4",
+          "rsi",
+          "macd",
+          "supertrend",
+          "sentiment"
+        ],
+        "tp_idx": 0,
+        "opened_ts": 1796974751.420667,
+        "ts": 1796974750.631985,
+        "timeframe": "1h",
+        "msg_id": 3755,
+        "updates": [
+          {
+            "t": 1796974751.420671,
+            "kind": "open",
+            "px": 0.5380393862724304
+          }
+        ]
       }
     ],
     "closed": [
@@ -3542,45 +3578,45 @@
     },
     "news": [
       {
+        "title": "Ledger says Bitcoin Taproot flaw was patched in November",
+        "source": "Cointelegraph",
+        "ts": 0
+      },
+      {
+        "title": "THORChain proposal offers nodes a way to turn away illicit funds",
+        "source": "Cointelegraph",
+        "ts": 0
+      },
+      {
+        "title": "Blockchain.com among first crypto exchanges registered by Nigerian SEC",
+        "source": "Cointelegraph",
+        "ts": 0
+      },
+      {
+        "title": "Washington state judge rules Coinbase staking is not a security",
+        "source": "Cointelegraph",
+        "ts": 0
+      },
+      {
+        "title": "Bitcoin extends losses as AI financing fears hit Asian stocks",
+        "source": "Cointelegraph",
+        "ts": 0
+      },
+      {
         "title": "Here\u2019s what happened in crypto today",
-        "source": "Cointelegraph",
-        "ts": 0
-      },
-      {
-        "title": "Anthropic warns it may be unable to stop AI from deploying itself",
-        "source": "Cointelegraph",
-        "ts": 0
-      },
-      {
-        "title": "Tezos co-founder pitches emergency \u2018rescue keys\u2019 in post-quantum upgrade",
-        "source": "Cointelegraph",
-        "ts": 0
-      },
-      {
-        "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
-        "source": "Cointelegraph",
-        "ts": 0
-      },
-      {
-        "title": "Ledger users urged to update devices over Bitcoin Taproot flaw",
-        "source": "Cointelegraph",
-        "ts": 0
-      },
-      {
-        "title": "Hong Kong\u2019s quantum warning, 7 blockchains already PQAI: Asia Express",
         "source": "Cointelegraph",
         "ts": 0
       }
     ],
     "fx_rates": {
-      "XAUUSD": 3698.1001,
-      "XAGUSD": 43.23,
-      "EURUSD": 1.08038,
-      "GBPUSD": 1.29391,
-      "USDJPY": 161.28799,
-      "AUDUSD": 0.65168,
-      "NZDUSD": 0.53804,
-      "US100": 25803.75
+      "XAUUSD": 3752.1001,
+      "XAGUSD": 44.21,
+      "EURUSD": 1.08237,
+      "GBPUSD": 1.29562,
+      "USDJPY": 161.12,
+      "AUDUSD": 0.65325,
+      "NZDUSD": 0.5392,
+      "US100": 26089.75
     },
     "period_stats": {
       "day": {
