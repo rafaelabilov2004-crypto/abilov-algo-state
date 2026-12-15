@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1797305886.6219661,
+  "updated_ts": 1797320539.04827,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 89,
+      "loop_n": 0,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1797305886.621419
+      "heartbeat_ts": 1797320539.04802
     }
   },
   "control": {
@@ -49,13 +49,11 @@
     "net_pnl": -691.82
   },
   "stats": {
-    "signals": 20,
+    "signals": 0,
     "entries": 0,
     "closes": 0,
     "updates": 0,
-    "rejections": {
-      "max_drawdown:0.151>=0.15": 18
-    },
+    "rejections": {},
     "wins": 0,
     "losses": 0
   },
@@ -65,8 +63,8 @@
     "usdt": null,
     "coins": [],
     "prices": {
-      "BTC/USDT": 45084.1,
-      "ETH/USDT": 1405.54
+      "BTC/USDT": 0.0,
+      "ETH/USDT": 0.0
     }
   },
   "open_positions": [],
@@ -2045,51 +2043,6 @@
         ]
       },
       {
-        "symbol": "BTCUSD",
-        "side": "LONG",
-        "strategy": "confluence",
-        "entry": 46712.69921875,
-        "sl": 45376.65531344,
-        "tp_levels": [
-          48115.54531933,
-          49117.57824831,
-          50119.61117729,
-          50720.83093468
-        ],
-        "tp_sizes": [
-          0.25,
-          0.25,
-          0.2,
-          0.3
-        ],
-        "reasons": [
-          "confluence_5",
-          "macd",
-          "stoch",
-          "pat_pin_bar",
-          "pat_hammer",
-          "sentiment"
-        ],
-        "tp_idx": 1,
-        "opened_ts": 1797005339.1134322,
-        "ts": 1797005337.507815,
-        "timeframe": "1h",
-        "msg_id": 3772,
-        "updates": [
-          {
-            "t": 1797005339.1134331,
-            "kind": "open",
-            "px": 46712.69921875
-          },
-          {
-            "t": 1797085430.175574,
-            "kind": "TP1",
-            "px": 48115.54531933,
-            "pct": 3.0
-          }
-        ]
-      },
-      {
         "symbol": "GBPUSD",
         "side": "SHORT",
         "strategy": "confluence",
@@ -2288,6 +2241,62 @@
       }
     ],
     "closed": [
+      {
+        "symbol": "BTCUSD",
+        "side": "LONG",
+        "strategy": "confluence",
+        "entry": 46712.69921875,
+        "sl": 45376.65531344,
+        "tp_levels": [
+          48115.54531933,
+          49117.57824831,
+          50119.61117729,
+          50720.83093468
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_5",
+          "macd",
+          "stoch",
+          "pat_pin_bar",
+          "pat_hammer",
+          "sentiment"
+        ],
+        "tp_idx": 1,
+        "opened_ts": 1797005339.1134322,
+        "ts": 1797005337.507815,
+        "timeframe": "1h",
+        "msg_id": 3772,
+        "updates": [
+          {
+            "t": 1797005339.1134331,
+            "kind": "open",
+            "px": 46712.69921875
+          },
+          {
+            "t": 1797085430.175574,
+            "kind": "TP1",
+            "px": 48115.54531933,
+            "pct": 3.0
+          },
+          {
+            "t": 1797309547.688896,
+            "kind": "SL",
+            "px": 45376.65531344,
+            "pct": -2.86
+          }
+        ],
+        "exit": 45376.65531344,
+        "reason": "SL",
+        "pct": -2.86,
+        "r_multiple": -1.0,
+        "closed_ts": 1797309547.688919
+      },
       {
         "symbol": "NZDUSD",
         "side": "SHORT",
@@ -3657,63 +3666,6 @@
         "pct": -0.985,
         "r_multiple": -1.0,
         "closed_ts": 1796916942.42524
-      },
-      {
-        "symbol": "EURUSD",
-        "side": "LONG",
-        "strategy": "confluence",
-        "entry": 1.0840108394622803,
-        "sl": 1.0796748,
-        "tp_levels": [
-          1.08856368,
-          1.09181572,
-          1.09506775,
-          1.09701897
-        ],
-        "tp_sizes": [
-          0.25,
-          0.25,
-          0.2,
-          0.3
-        ],
-        "reasons": [
-          "confluence_7",
-          "rsi",
-          "macd",
-          "stoch",
-          "supertrend",
-          "pat_pin_bar",
-          "pat_hammer"
-        ],
-        "tp_idx": 1,
-        "opened_ts": 1796399224.901876,
-        "ts": 1796399223.6704042,
-        "timeframe": "1h",
-        "msg_id": 3589,
-        "updates": [
-          {
-            "t": 1796399224.901877,
-            "kind": "open",
-            "px": 1.0840108394622803
-          },
-          {
-            "t": 1796822038.701623,
-            "kind": "TP1",
-            "px": 1.08856368,
-            "pct": 0.42
-          },
-          {
-            "t": 1796915116.6445901,
-            "kind": "SL",
-            "px": 1.0796748,
-            "pct": -0.4
-          }
-        ],
-        "exit": 1.0796748,
-        "reason": "SL",
-        "pct": -0.4,
-        "r_multiple": -1.0,
-        "closed_ts": 1796915116.644607
       }
     ]
   },
@@ -3725,17 +3677,22 @@
     },
     "news": [
       {
+        "title": "Here\u2019s what happened in crypto today",
+        "source": "Cointelegraph",
+        "ts": 0
+      },
+      {
+        "title": "\u2018Rip that bandaid off\u2019: Vitalik Buterin pitches 160-bit Ethereum security",
+        "source": "Cointelegraph",
+        "ts": 0
+      },
+      {
         "title": "US states sue to block CFTC\u2019s new prediction market rule",
         "source": "Cointelegraph",
         "ts": 0
       },
       {
         "title": "Trezor says more data leaked from Skladon, affecting 114K customers",
-        "source": "Cointelegraph",
-        "ts": 0
-      },
-      {
-        "title": "Here\u2019s what happened in crypto today",
         "source": "Cointelegraph",
         "ts": 0
       },
@@ -3748,22 +3705,17 @@
         "title": "US regulator kicks off stablecoin licensing under new federal rules",
         "source": "Cointelegraph",
         "ts": 0
-      },
-      {
-        "title": "US disrupts Akira ransomware network following $3M USDT seizure",
-        "source": "Cointelegraph",
-        "ts": 0
       }
     ],
     "fx_rates": {
-      "XAUUSD": 3715.80005,
-      "XAGUSD": 42.555,
-      "EURUSD": 1.07423,
-      "GBPUSD": 1.28429,
-      "USDJPY": 161.76401,
-      "AUDUSD": 0.64454,
-      "NZDUSD": 0.53505,
-      "US100": 26381.25
+      "XAUUSD": 3726.8999,
+      "XAGUSD": 42.985,
+      "EURUSD": 1.07365,
+      "GBPUSD": 1.28256,
+      "USDJPY": 161.856,
+      "AUDUSD": 0.64612,
+      "NZDUSD": 0.53525,
+      "US100": 26515.75
     },
     "period_stats": {
       "day": {
@@ -3788,10 +3740,10 @@
   },
   "challenge": {
     "start": 1000.0,
-    "balance": 1470.85,
+    "balance": 1428.78,
     "currency": "$",
-    "total_return_pct": 47.09,
-    "closed": 1013,
+    "total_return_pct": 42.88,
+    "closed": 1014,
     "wins": 247,
     "peak": 2838.55
   }
