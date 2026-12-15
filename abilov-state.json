@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1797328169.5815392,
+  "updated_ts": 1797328574.051223,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 0,
+      "loop_n": 2,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1797328169.581378
+      "heartbeat_ts": 1797328574.050612
     }
   },
   "control": {
@@ -2284,6 +2284,45 @@
             "px": 3732.39990234375
           }
         ]
+      },
+      {
+        "symbol": "XAGUSD",
+        "side": "LONG",
+        "strategy": "confluence",
+        "entry": 42.82500076293945,
+        "sl": 41.95883362,
+        "tp_levels": [
+          43.73447626,
+          44.38410161,
+          45.03372697,
+          45.42350218
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_5",
+          "rsi",
+          "macd",
+          "supertrend",
+          "pat_structure",
+          "sentiment"
+        ],
+        "tp_idx": 0,
+        "opened_ts": 1797328191.6242628,
+        "ts": 1797328190.519548,
+        "timeframe": "1h",
+        "msg_id": 3811,
+        "updates": [
+          {
+            "t": 1797328191.624265,
+            "kind": "open",
+            "px": 42.82500076293945
+          }
+        ]
       }
     ],
     "closed": [
@@ -3723,6 +3762,11 @@
     },
     "news": [
       {
+        "title": "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK",
+        "source": "Cointelegraph",
+        "ts": 0
+      },
+      {
         "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
         "source": "Cointelegraph",
         "ts": 0
@@ -3746,22 +3790,17 @@
         "title": "Trezor says more data leaked from Skladon, affecting 114K customers",
         "source": "Cointelegraph",
         "ts": 0
-      },
-      {
-        "title": "Massachusetts top court upholds ban on Kalshi sports contracts",
-        "source": "Cointelegraph",
-        "ts": 0
       }
     ],
     "fx_rates": {
-      "XAUUSD": 3718.69995,
-      "XAGUSD": 42.805,
-      "EURUSD": 1.07377,
-      "GBPUSD": 1.28312,
-      "USDJPY": 161.839,
-      "AUDUSD": 0.6445,
-      "NZDUSD": 0.53456,
-      "US100": 26383.25
+      "XAUUSD": 3723.69995,
+      "XAGUSD": 42.87,
+      "EURUSD": 1.07423,
+      "GBPUSD": 1.28381,
+      "USDJPY": 161.871,
+      "AUDUSD": 0.64454,
+      "NZDUSD": 0.53479,
+      "US100": 26385.0
     },
     "period_stats": {
       "day": {
