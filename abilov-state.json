@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1797356743.2059982,
+  "updated_ts": 1797356809.402066,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 237,
+      "loop_n": 238,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1797356743.205673
+      "heartbeat_ts": 1797356809.401833
     }
   },
   "control": {
@@ -2036,45 +2036,6 @@
         ]
       },
       {
-        "symbol": "US500",
-        "side": "LONG",
-        "strategy": "confluence",
-        "entry": 7080.0,
-        "sl": 6998.4000672,
-        "tp_levels": [
-          7165.67992944,
-          7226.87987904,
-          7288.07982864,
-          7324.79979841
-        ],
-        "tp_sizes": [
-          0.25,
-          0.25,
-          0.2,
-          0.3
-        ],
-        "reasons": [
-          "confluence_5",
-          "rsi",
-          "macd",
-          "pat_engulfing",
-          "pat_structure",
-          "sentiment"
-        ],
-        "tp_idx": 0,
-        "opened_ts": 1797003910.540024,
-        "ts": 1797003909.773847,
-        "timeframe": "1h",
-        "msg_id": 3771,
-        "updates": [
-          {
-            "t": 1797003910.540025,
-            "kind": "open",
-            "px": 7080.0
-          }
-        ]
-      },
-      {
         "symbol": "GBPUSD",
         "side": "SHORT",
         "strategy": "confluence",
@@ -2436,6 +2397,56 @@
       }
     ],
     "closed": [
+      {
+        "symbol": "US500",
+        "side": "LONG",
+        "strategy": "confluence",
+        "entry": 7080.0,
+        "sl": 6998.4000672,
+        "tp_levels": [
+          7165.67992944,
+          7226.87987904,
+          7288.07982864,
+          7324.79979841
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_5",
+          "rsi",
+          "macd",
+          "pat_engulfing",
+          "pat_structure",
+          "sentiment"
+        ],
+        "tp_idx": 0,
+        "opened_ts": 1797003910.540024,
+        "ts": 1797003909.773847,
+        "timeframe": "1h",
+        "msg_id": 3771,
+        "updates": [
+          {
+            "t": 1797003910.540025,
+            "kind": "open",
+            "px": 7080.0
+          },
+          {
+            "t": 1797356807.2098,
+            "kind": "SL",
+            "px": 6998.4000672,
+            "pct": -1.15
+          }
+        ],
+        "exit": 6998.4000672,
+        "reason": "SL",
+        "pct": -1.153,
+        "r_multiple": -1.0,
+        "closed_ts": 1797356807.209811
+      },
       {
         "symbol": "NVDA",
         "side": "LONG",
@@ -3798,56 +3809,6 @@
         "pct": -3.042,
         "r_multiple": -1.0,
         "closed_ts": 1796928521.300233
-      },
-      {
-        "symbol": "NVDA",
-        "side": "LONG",
-        "strategy": "confluence",
-        "entry": 132.52000427246094,
-        "sl": 126.18262884,
-        "tp_levels": [
-          139.17424847,
-          143.92728005,
-          148.68031162,
-          151.53213057
-        ],
-        "tp_sizes": [
-          0.25,
-          0.25,
-          0.2,
-          0.3
-        ],
-        "reasons": [
-          "confluence_5",
-          "macd",
-          "stoch",
-          "pat_star",
-          "pat_structure",
-          "sentiment"
-        ],
-        "tp_idx": 0,
-        "opened_ts": 1796827536.004391,
-        "ts": 1796827533.823414,
-        "timeframe": "1h",
-        "msg_id": 3672,
-        "updates": [
-          {
-            "t": 1796827536.004394,
-            "kind": "open",
-            "px": 132.52000427246094
-          },
-          {
-            "t": 1796925667.537775,
-            "kind": "SL",
-            "px": 126.18262884,
-            "pct": -4.78
-          }
-        ],
-        "exit": 126.18262884,
-        "reason": "SL",
-        "pct": -4.782,
-        "r_multiple": -1.0,
-        "closed_ts": 1796925667.537801
       }
     ]
   },
@@ -3858,6 +3819,11 @@
       "bias": 1
     },
     "news": [
+      {
+        "title": "Google Cloud shuts down blockchain node services amid institutional push",
+        "source": "Cointelegraph",
+        "ts": 0
+      },
       {
         "title": "Here\u2019s what happened in crypto today",
         "source": "Cointelegraph",
@@ -3882,22 +3848,17 @@
         "title": "Euroclear, French central bank launch tokenized debt in $322B market",
         "source": "Cointelegraph",
         "ts": 0
-      },
-      {
-        "title": "Perpetuals targets perps trading losses with mandatory stop-loss contracts",
-        "source": "Cointelegraph",
-        "ts": 0
       }
     ],
     "fx_rates": {
-      "XAUUSD": 3726.69995,
-      "XAGUSD": 43.17,
-      "EURUSD": 1.07712,
-      "GBPUSD": 1.28513,
-      "USDJPY": 161.717,
-      "AUDUSD": 0.64421,
-      "NZDUSD": 0.53657,
-      "US100": 26282.0
+      "XAUUSD": 3726.6001,
+      "XAGUSD": 43.165,
+      "EURUSD": 1.07701,
+      "GBPUSD": 1.28508,
+      "USDJPY": 161.748,
+      "AUDUSD": 0.64429,
+      "NZDUSD": 0.5366,
+      "US100": 26248.25
     },
     "period_stats": {
       "day": {
@@ -3922,10 +3883,10 @@
   },
   "challenge": {
     "start": 1000.0,
-    "balance": 1343.3,
+    "balance": 1327.82,
     "currency": "$",
-    "total_return_pct": 34.33,
-    "closed": 1017,
+    "total_return_pct": 32.78,
+    "closed": 1018,
     "wins": 247,
     "peak": 2838.55
   }
