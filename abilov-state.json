@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1797328574.051223,
+  "updated_ts": 1797329544.463745,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 2,
+      "loop_n": 3,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1797328574.050612
+      "heartbeat_ts": 1797329544.463058
     }
   },
   "control": {
@@ -49,7 +49,7 @@
     "net_pnl": -691.82
   },
   "stats": {
-    "signals": 0,
+    "signals": 2,
     "entries": 0,
     "closes": 0,
     "updates": 0,
@@ -2323,6 +2323,45 @@
             "px": 42.82500076293945
           }
         ]
+      },
+      {
+        "symbol": "NZDUSD",
+        "side": "SHORT",
+        "strategy": "confluence",
+        "entry": 0.5347879528999329,
+        "sl": 0.5369271,
+        "tp_levels": [
+          0.53254184,
+          0.53093748,
+          0.52933312,
+          0.5283705
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_5",
+          "ema_trend",
+          "adx_strong",
+          "rsi",
+          "stoch",
+          "supertrend"
+        ],
+        "tp_idx": 0,
+        "opened_ts": 1797328581.082834,
+        "ts": 1797328580.394238,
+        "timeframe": "1h",
+        "msg_id": 3813,
+        "updates": [
+          {
+            "t": 1797328581.082837,
+            "kind": "open",
+            "px": 0.5347879528999329
+          }
+        ]
       }
     ],
     "closed": [
@@ -3793,14 +3832,14 @@
       }
     ],
     "fx_rates": {
-      "XAUUSD": 3723.69995,
-      "XAGUSD": 42.87,
-      "EURUSD": 1.07423,
-      "GBPUSD": 1.28381,
-      "USDJPY": 161.871,
-      "AUDUSD": 0.64454,
-      "NZDUSD": 0.53479,
-      "US100": 26385.0
+      "XAUUSD": 3727.80005,
+      "XAGUSD": 42.995,
+      "EURUSD": 1.07434,
+      "GBPUSD": 1.28426,
+      "USDJPY": 161.899,
+      "AUDUSD": 0.64462,
+      "NZDUSD": 0.53496,
+      "US100": 26423.75
     },
     "period_stats": {
       "day": {
