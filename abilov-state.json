@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1797331157.1626828,
+  "updated_ts": 1797335173.632931,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 4,
+      "loop_n": 5,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1797331157.162412
+      "heartbeat_ts": 1797335173.6324859
     }
   },
   "control": {
@@ -49,12 +49,12 @@
     "net_pnl": -691.82
   },
   "stats": {
-    "signals": 6,
+    "signals": 9,
     "entries": 0,
     "closes": 0,
     "updates": 0,
     "rejections": {
-      "max_drawdown:0.151>=0.15": 4
+      "max_drawdown:0.151>=0.15": 8
     },
     "wins": 0,
     "losses": 0
@@ -65,8 +65,8 @@
     "usdt": null,
     "coins": [],
     "prices": {
-      "BTC/USDT": 44942.7,
-      "ETH/USDT": 1347.48
+      "BTC/USDT": 44968.3,
+      "ETH/USDT": 1356.09
     }
   },
   "open_positions": [],
@@ -2170,45 +2170,6 @@
         ]
       },
       {
-        "symbol": "USOIL",
-        "side": "LONG",
-        "strategy": "confluence",
-        "entry": 78.08000183105469,
-        "sl": 76.71759542,
-        "tp_levels": [
-          79.51052856,
-          80.53233337,
-          81.55413817,
-          82.16722106
-        ],
-        "tp_sizes": [
-          0.25,
-          0.25,
-          0.2,
-          0.3
-        ],
-        "reasons": [
-          "confluence_5",
-          "rsi",
-          "macd",
-          "stoch",
-          "pat_star",
-          "sentiment"
-        ],
-        "tp_idx": 0,
-        "opened_ts": 1797274189.775178,
-        "ts": 1797274189.0765529,
-        "timeframe": "1h",
-        "msg_id": 3799,
-        "updates": [
-          {
-            "t": 1797274189.775178,
-            "kind": "open",
-            "px": 78.08000183105469
-          }
-        ]
-      },
-      {
         "symbol": "NVDA",
         "side": "LONG",
         "strategy": "confluence",
@@ -2407,6 +2368,56 @@
       }
     ],
     "closed": [
+      {
+        "symbol": "USOIL",
+        "side": "LONG",
+        "strategy": "confluence",
+        "entry": 78.08000183105469,
+        "sl": 76.71759542,
+        "tp_levels": [
+          79.51052856,
+          80.53233337,
+          81.55413817,
+          82.16722106
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_5",
+          "rsi",
+          "macd",
+          "stoch",
+          "pat_star",
+          "sentiment"
+        ],
+        "tp_idx": 0,
+        "opened_ts": 1797274189.775178,
+        "ts": 1797274189.0765529,
+        "timeframe": "1h",
+        "msg_id": 3799,
+        "updates": [
+          {
+            "t": 1797274189.775178,
+            "kind": "open",
+            "px": 78.08000183105469
+          },
+          {
+            "t": 1797331161.2199209,
+            "kind": "SL",
+            "px": 76.71759542,
+            "pct": -1.74
+          }
+        ],
+        "exit": 76.71759542,
+        "reason": "SL",
+        "pct": -1.745,
+        "r_multiple": -1.0,
+        "closed_ts": 1797331161.219945
+      },
       {
         "symbol": "BTCUSD",
         "side": "LONG",
@@ -3781,57 +3792,6 @@
         "pct": -0.4,
         "r_multiple": -1.0,
         "closed_ts": 1796917864.108107
-      },
-      {
-        "symbol": "US500",
-        "side": "LONG",
-        "strategy": "confluence",
-        "entry": 7231.0,
-        "sl": 7159.7808257,
-        "tp_levels": [
-          7305.78013302,
-          7359.19451374,
-          7412.60889447,
-          7444.65752291
-        ],
-        "tp_sizes": [
-          0.25,
-          0.25,
-          0.2,
-          0.3
-        ],
-        "reasons": [
-          "confluence_6",
-          "macd",
-          "stoch",
-          "supertrend",
-          "pat_pin_bar",
-          "pat_hammer",
-          "sentiment"
-        ],
-        "tp_idx": 0,
-        "opened_ts": 1796849744.372719,
-        "ts": 1796849743.37631,
-        "timeframe": "1h",
-        "msg_id": 3703,
-        "updates": [
-          {
-            "t": 1796849744.372719,
-            "kind": "open",
-            "px": 7231.0
-          },
-          {
-            "t": 1796916942.425225,
-            "kind": "SL",
-            "px": 7159.7808257,
-            "pct": -0.98
-          }
-        ],
-        "exit": 7159.7808257,
-        "reason": "SL",
-        "pct": -0.985,
-        "r_multiple": -1.0,
-        "closed_ts": 1796916942.42524
       }
     ]
   },
@@ -3842,6 +3802,21 @@
       "bias": 1
     },
     "news": [
+      {
+        "title": "Euroclear, French central bank launch tokenized debt in $322B market",
+        "source": "Cointelegraph",
+        "ts": 0
+      },
+      {
+        "title": "Perpetuals targets perps trading losses with mandatory stop-loss contracts",
+        "source": "Cointelegraph",
+        "ts": 0
+      },
+      {
+        "title": "EU regulator urges crypto users to avoid unauthorized providers",
+        "source": "Cointelegraph",
+        "ts": 0
+      },
       {
         "title": "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK",
         "source": "Cointelegraph",
@@ -3856,32 +3831,17 @@
         "title": "Here\u2019s what happened in crypto today",
         "source": "Cointelegraph",
         "ts": 0
-      },
-      {
-        "title": "\u2018Rip that bandaid off\u2019: Vitalik Buterin pitches 160-bit Ethereum security",
-        "source": "Cointelegraph",
-        "ts": 0
-      },
-      {
-        "title": "US states sue to block CFTC\u2019s new prediction market rule",
-        "source": "Cointelegraph",
-        "ts": 0
-      },
-      {
-        "title": "Trezor says more data leaked from Skladon, affecting 114K customers",
-        "source": "Cointelegraph",
-        "ts": 0
       }
     ],
     "fx_rates": {
-      "XAUUSD": 3725.80005,
-      "XAGUSD": 42.96,
-      "EURUSD": 1.07434,
-      "GBPUSD": 1.28332,
-      "USDJPY": 161.84399,
+      "XAUUSD": 3716.30005,
+      "XAGUSD": 42.795,
+      "EURUSD": 1.07342,
+      "GBPUSD": 1.28213,
+      "USDJPY": 161.935,
       "AUDUSD": 0.64445,
-      "NZDUSD": 0.53525,
-      "US100": 26369.25
+      "NZDUSD": 0.53513,
+      "US100": 26414.25
     },
     "period_stats": {
       "day": {
@@ -3906,10 +3866,10 @@
   },
   "challenge": {
     "start": 1000.0,
-    "balance": 1428.78,
+    "balance": 1403.85,
     "currency": "$",
-    "total_return_pct": 42.88,
-    "closed": 1014,
+    "total_return_pct": 40.38,
+    "closed": 1015,
     "wins": 247,
     "peak": 2838.55
   }
