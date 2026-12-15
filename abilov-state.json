@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1797320539.04827,
+  "updated_ts": 1797321592.690665,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 0,
+      "loop_n": 1,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1797320539.04802
+      "heartbeat_ts": 1797321592.690308
     }
   },
   "control": {
@@ -1593,7 +1593,7 @@
           "supertrend",
           "pat_structure"
         ],
-        "tp_idx": 2,
+        "tp_idx": 3,
         "opened_ts": 1796867541.2062058,
         "ts": 1796867539.826755,
         "timeframe": "1h",
@@ -1615,6 +1615,12 @@
             "kind": "TP2",
             "px": 45742.68031902,
             "pct": 6.57
+          },
+          {
+            "t": 1797320547.1143181,
+            "kind": "TP3",
+            "px": 44402.82218372,
+            "pct": 9.3
           }
         ]
       },
@@ -2236,6 +2242,46 @@
             "t": 1797277441.6258078,
             "kind": "open",
             "px": 126.06069946289062
+          }
+        ]
+      },
+      {
+        "symbol": "XAUUSD",
+        "side": "LONG",
+        "strategy": "confluence",
+        "entry": 3732.39990234375,
+        "sl": 3690.60886907,
+        "tp_levels": [
+          3776.28048728,
+          3807.62376224,
+          3838.9670372,
+          3857.77300217
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_7",
+          "rsi",
+          "macd",
+          "supertrend",
+          "pat_engulfing",
+          "pat_star",
+          "pat_structure"
+        ],
+        "tp_idx": 0,
+        "opened_ts": 1797321592.687422,
+        "ts": 1797321591.690393,
+        "timeframe": "1h",
+        "msg_id": 3809,
+        "updates": [
+          {
+            "t": 1797321592.687423,
+            "kind": "open",
+            "px": 3732.39990234375
           }
         ]
       }
@@ -3677,6 +3723,11 @@
     },
     "news": [
       {
+        "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
+        "source": "Cointelegraph",
+        "ts": 0
+      },
+      {
         "title": "Here\u2019s what happened in crypto today",
         "source": "Cointelegraph",
         "ts": 0
@@ -3700,22 +3751,17 @@
         "title": "Massachusetts top court upholds ban on Kalshi sports contracts",
         "source": "Cointelegraph",
         "ts": 0
-      },
-      {
-        "title": "US regulator kicks off stablecoin licensing under new federal rules",
-        "source": "Cointelegraph",
-        "ts": 0
       }
     ],
     "fx_rates": {
-      "XAUUSD": 3726.8999,
-      "XAGUSD": 42.985,
+      "XAUUSD": 3732.3999,
+      "XAGUSD": 43.07,
       "EURUSD": 1.07365,
-      "GBPUSD": 1.28256,
-      "USDJPY": 161.856,
-      "AUDUSD": 0.64612,
-      "NZDUSD": 0.53525,
-      "US100": 26515.75
+      "GBPUSD": 1.28301,
+      "USDJPY": 161.839,
+      "AUDUSD": 0.64599,
+      "NZDUSD": 0.53519,
+      "US100": 26502.0
     },
     "period_stats": {
       "day": {
