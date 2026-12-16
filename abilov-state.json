@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1797447532.450284,
+  "updated_ts": 1797447599.410412,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 177,
+      "loop_n": 178,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1797447532.449712
+      "heartbeat_ts": 1797447599.4099982
     }
   },
   "control": {
@@ -2293,6 +2293,44 @@
             "pct": 3.04
           }
         ]
+      },
+      {
+        "symbol": "US30",
+        "side": "LONG",
+        "strategy": "confluence",
+        "entry": 48424.0,
+        "sl": 47997.18733293,
+        "tp_levels": [
+          48872.15330042,
+          49192.26280073,
+          49512.37230103,
+          49704.43800121
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_4",
+          "rsi",
+          "macd",
+          "donchian",
+          "sentiment"
+        ],
+        "tp_idx": 0,
+        "opened_ts": 1797447599.4056928,
+        "ts": 1797447598.5138218,
+        "timeframe": "1h",
+        "msg_id": 3864,
+        "updates": [
+          {
+            "t": 1797447599.405695,
+            "kind": "open",
+            "px": 48424.0
+          }
+        ]
       }
     ],
     "closed": [
@@ -3695,14 +3733,14 @@
       }
     ],
     "fx_rates": {
-      "XAUUSD": 3650.1001,
-      "XAGUSD": 42.1,
-      "EURUSD": 1.06678,
-      "GBPUSD": 1.27457,
-      "USDJPY": 162.24001,
+      "XAUUSD": 3655.30005,
+      "XAGUSD": 42.23,
+      "EURUSD": 1.06655,
+      "GBPUSD": 1.27445,
+      "USDJPY": 162.258,
       "AUDUSD": 0.63881,
-      "NZDUSD": 0.53211,
-      "US100": 26451.75
+      "NZDUSD": 0.53206,
+      "US100": 26534.75
     },
     "period_stats": {
       "day": {
