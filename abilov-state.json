@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1797511941.576491,
+  "updated_ts": 1797512009.585244,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 16,
+      "loop_n": 17,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1797511941.575789
+      "heartbeat_ts": 1797512009.584964
     }
   },
   "control": {
@@ -2444,6 +2444,45 @@
             "t": 1797511751.437768,
             "kind": "open",
             "px": 0.6431281566619873
+          }
+        ]
+      },
+      {
+        "symbol": "NZDUSD",
+        "side": "LONG",
+        "strategy": "confluence",
+        "entry": 0.5331911444664001,
+        "sl": 0.53105838,
+        "tp_levels": [
+          0.53543055,
+          0.53703012,
+          0.53862969,
+          0.53958944
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_5",
+          "rsi",
+          "macd",
+          "donchian",
+          "pat_engulfing",
+          "sentiment"
+        ],
+        "tp_idx": 0,
+        "opened_ts": 1797512009.579585,
+        "ts": 1797512008.334411,
+        "timeframe": "1h",
+        "msg_id": 3886,
+        "updates": [
+          {
+            "t": 1797512009.579586,
+            "kind": "open",
+            "px": 0.5331911444664001
           }
         ]
       }
