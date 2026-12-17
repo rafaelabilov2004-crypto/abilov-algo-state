@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1797512975.3240168,
+  "updated_ts": 1797513040.7248828,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 32,
+      "loop_n": 33,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1797512975.323352
+      "heartbeat_ts": 1797513040.724385
     }
   },
   "control": {
@@ -2064,7 +2064,7 @@
           "pat_engulfing",
           "sentiment"
         ],
-        "tp_idx": 2,
+        "tp_idx": 3,
         "opened_ts": 1797426030.4195762,
         "ts": 1797426029.34572,
         "timeframe": "1h",
@@ -2086,6 +2086,12 @@
             "kind": "TP2",
             "px": 79.39129102,
             "pct": 2.49
+          },
+          {
+            "t": 1797513039.07241,
+            "kind": "TP3",
+            "px": 80.19599599,
+            "pct": 3.53
           }
         ]
       },
@@ -2485,6 +2491,46 @@
             "t": 1797512009.579586,
             "kind": "open",
             "px": 0.5331911444664001
+          }
+        ]
+      },
+      {
+        "symbol": "GBPUSD",
+        "side": "LONG",
+        "strategy": "confluence",
+        "entry": 1.2775797843933105,
+        "sl": 1.27246947,
+        "tp_levels": [
+          1.28294562,
+          1.28677836,
+          1.2906111,
+          1.29291074
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_6",
+          "rsi",
+          "macd",
+          "stoch",
+          "pat_pin_bar",
+          "pat_hammer",
+          "sentiment"
+        ],
+        "tp_idx": 0,
+        "opened_ts": 1797513040.718291,
+        "ts": 1797513040.0160918,
+        "timeframe": "1h",
+        "msg_id": 3888,
+        "updates": [
+          {
+            "t": 1797513040.718292,
+            "kind": "open",
+            "px": 1.2775797843933105
           }
         ]
       }
