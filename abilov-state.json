@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1797539471.78896,
+  "updated_ts": 1797539541.448416,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 356,
+      "loop_n": 357,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1797539471.784731
+      "heartbeat_ts": 1797539541.448006
     }
   },
   "control": {
@@ -2367,6 +2367,45 @@
             "t": 1797533918.827583,
             "kind": "open",
             "px": 1.2775471210479736
+          }
+        ]
+      },
+      {
+        "symbol": "AAPL",
+        "side": "LONG",
+        "strategy": "confluence",
+        "entry": 328.94000244140625,
+        "sl": 323.94501986,
+        "tp_levels": [
+          334.18473416,
+          337.9309711,
+          341.67720804,
+          343.9249502
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_5",
+          "macd",
+          "pat_pin_bar",
+          "pat_hammer",
+          "pat_structure",
+          "sentiment"
+        ],
+        "tp_idx": 0,
+        "opened_ts": 1797539541.443847,
+        "ts": 1797539539.980185,
+        "timeframe": "1h",
+        "msg_id": 3914,
+        "updates": [
+          {
+            "t": 1797539541.443848,
+            "kind": "open",
+            "px": 328.94000244140625
           }
         ]
       }
