@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1797511172.897685,
+  "updated_ts": 1797511239.2847931,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 4,
+      "loop_n": 5,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1797511172.897045
+      "heartbeat_ts": 1797511239.284209
     }
   },
   "control": {
@@ -2328,6 +2328,44 @@
             "t": 1797510986.697376,
             "kind": "open",
             "px": 3703.10009765625
+          }
+        ]
+      },
+      {
+        "symbol": "EURUSD",
+        "side": "LONG",
+        "strategy": "confluence",
+        "entry": 1.0705492496490479,
+        "sl": 1.06626705,
+        "tp_levels": [
+          1.07504556,
+          1.0782572,
+          1.08146885,
+          1.08339584
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_4",
+          "rsi",
+          "macd",
+          "supertrend",
+          "sentiment"
+        ],
+        "tp_idx": 0,
+        "opened_ts": 1797511239.2777889,
+        "ts": 1797511238.4485161,
+        "timeframe": "1h",
+        "msg_id": 3883,
+        "updates": [
+          {
+            "t": 1797511239.277792,
+            "kind": "open",
+            "px": 1.0705492496490479
           }
         ]
       }
