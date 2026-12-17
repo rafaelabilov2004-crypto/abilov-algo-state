@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1797550719.2177038,
+  "updated_ts": 1797550784.072054,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 518,
+      "loop_n": 519,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1797550719.2170591
+      "heartbeat_ts": 1797550784.071626
     }
   },
   "control": {
@@ -2406,6 +2406,44 @@
             "t": 1797550273.647955,
             "kind": "open",
             "px": 1449.699951171875
+          }
+        ]
+      },
+      {
+        "symbol": "BTCUSD",
+        "side": "SHORT",
+        "strategy": "confluence",
+        "entry": 44537.390625,
+        "sl": 45887.34660809,
+        "tp_levels": [
+          43119.93684275,
+          42107.46985544,
+          41095.00286812,
+          40487.52267573
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_4",
+          "rsi",
+          "macd",
+          "donchian",
+          "supertrend"
+        ],
+        "tp_idx": 0,
+        "opened_ts": 1797550784.0654879,
+        "ts": 1797550783.34423,
+        "timeframe": "1h",
+        "msg_id": 3917,
+        "updates": [
+          {
+            "t": 1797550784.0654888,
+            "kind": "open",
+            "px": 44537.390625
           }
         ]
       }
