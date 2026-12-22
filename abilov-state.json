@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1797950611.4680488,
+  "updated_ts": 1797950677.522312,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 161,
+      "loop_n": 162,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1797950611.467154
+      "heartbeat_ts": 1797950677.521743
     }
   },
   "control": {
@@ -2460,6 +2460,46 @@
             "t": 1797950356.478018,
             "kind": "open",
             "px": 135.44000244140625
+          }
+        ]
+      },
+      {
+        "symbol": "AUDUSD",
+        "side": "LONG",
+        "strategy": "confluence",
+        "entry": 0.6508721709251404,
+        "sl": 0.64826868,
+        "tp_levels": [
+          0.65360583,
+          0.65555845,
+          0.65751107,
+          0.65868264
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_8",
+          "ema_trend",
+          "adx_strong",
+          "rsi",
+          "macd",
+          "donchian",
+          "supertrend"
+        ],
+        "tp_idx": 0,
+        "opened_ts": 1797950617.278132,
+        "ts": 1797950616.458154,
+        "timeframe": "1h",
+        "msg_id": 4002,
+        "updates": [
+          {
+            "t": 1797950617.278132,
+            "kind": "open",
+            "px": 0.6508721709251404
           }
         ]
       }
