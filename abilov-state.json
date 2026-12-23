@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1798048394.1132128,
+  "updated_ts": 1798052460.5771399,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 341,
+      "loop_n": 0,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1798048394.111413
+      "heartbeat_ts": 1798052460.5767
     }
   },
   "control": {
@@ -49,13 +49,11 @@
     "net_pnl": -691.82
   },
   "stats": {
-    "signals": 50,
+    "signals": 0,
     "entries": 0,
     "closes": 0,
     "updates": 0,
-    "rejections": {
-      "max_drawdown:0.151>=0.15": 49
-    },
+    "rejections": {},
     "wins": 0,
     "losses": 0
   },
@@ -65,8 +63,8 @@
     "usdt": null,
     "coins": [],
     "prices": {
-      "BTC/USDT": 47557.8,
-      "ETH/USDT": 1551.89
+      "BTC/USDT": 0.0,
+      "ETH/USDT": 0.0
     }
   },
   "open_positions": [],
@@ -2627,7 +2625,9 @@
             "px": 81.06999969482422
           }
         ]
-      },
+      }
+    ],
+    "closed": [
       {
         "symbol": "XAUUSD",
         "side": "SHORT",
@@ -2665,11 +2665,20 @@
             "t": 1798039816.278743,
             "kind": "open",
             "px": 3585.5
+          },
+          {
+            "t": 1798048403.840995,
+            "kind": "SL",
+            "px": 3621.32932014,
+            "pct": -1.0
           }
-        ]
-      }
-    ],
-    "closed": [
+        ],
+        "exit": 3621.32932014,
+        "reason": "SL",
+        "pct": -0.999,
+        "r_multiple": -1.0,
+        "closed_ts": 1798048403.8439412
+      },
       {
         "symbol": "XAUUSD",
         "side": "SHORT",
@@ -4062,73 +4071,6 @@
         "pct": -3.257,
         "r_multiple": -1.0,
         "closed_ts": 1797609413.4185338
-      },
-      {
-        "symbol": "US30",
-        "side": "LONG",
-        "strategy": "confluence",
-        "entry": 48424.0,
-        "sl": 47997.18733293,
-        "tp_levels": [
-          48872.15330042,
-          49192.26280073,
-          49512.37230103,
-          49704.43800121
-        ],
-        "tp_sizes": [
-          0.25,
-          0.25,
-          0.2,
-          0.3
-        ],
-        "reasons": [
-          "confluence_4",
-          "rsi",
-          "macd",
-          "donchian",
-          "sentiment"
-        ],
-        "tp_idx": 3,
-        "opened_ts": 1797447599.4056928,
-        "ts": 1797447598.5138218,
-        "timeframe": "1h",
-        "msg_id": 3864,
-        "updates": [
-          {
-            "t": 1797447599.405695,
-            "kind": "open",
-            "px": 48424.0
-          },
-          {
-            "t": 1797520350.806554,
-            "kind": "TP1",
-            "px": 48872.15330042,
-            "pct": 0.93
-          },
-          {
-            "t": 1797526249.998347,
-            "kind": "TP2",
-            "px": 49192.26280073,
-            "pct": 1.59
-          },
-          {
-            "t": 1797604738.366839,
-            "kind": "TP3",
-            "px": 49512.37230103,
-            "pct": 2.25
-          },
-          {
-            "t": 1797607205.616458,
-            "kind": "TP4",
-            "px": 49704.43800121,
-            "pct": 2.64
-          }
-        ],
-        "exit": 49704.43800121,
-        "reason": "TP4",
-        "pct": 2.644,
-        "r_multiple": 3.0,
-        "closed_ts": 1797607205.616477
       }
     ]
   },
@@ -4139,6 +4081,11 @@
       "bias": 1
     },
     "news": [
+      {
+        "title": "Zelenskyy signs law regulating Ukraine\u2019s crypto market, taxing profits",
+        "source": "Cointelegraph",
+        "ts": 0
+      },
       {
         "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
         "source": "Cointelegraph",
@@ -4163,22 +4110,17 @@
         "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
         "source": "Cointelegraph",
         "ts": 0
-      },
-      {
-        "title": "How to survive a merry little crypto interrogation this Christmas",
-        "source": "Cointelegraph",
-        "ts": 0
       }
     ],
     "fx_rates": {
-      "XAUUSD": 3620.80005,
-      "XAGUSD": 41.83,
-      "EURUSD": 1.06792,
-      "GBPUSD": 1.27489,
-      "USDJPY": 161.67799,
-      "AUDUSD": 0.65036,
-      "NZDUSD": 0.53749,
-      "US100": 27983.5
+      "XAUUSD": 3621.6001,
+      "XAGUSD": 41.845,
+      "EURUSD": 1.06781,
+      "GBPUSD": 1.27486,
+      "USDJPY": 161.778,
+      "AUDUSD": 0.65028,
+      "NZDUSD": 0.53755,
+      "US100": 28043.5
     },
     "period_stats": {
       "day": {
@@ -4203,10 +4145,10 @@
   },
   "challenge": {
     "start": 1000.0,
-    "balance": 2052.31,
+    "balance": 2031.8,
     "currency": "$",
-    "total_return_pct": 105.23,
-    "closed": 1074,
+    "total_return_pct": 103.18,
+    "closed": 1075,
     "wins": 265,
     "peak": 2838.55
   }
