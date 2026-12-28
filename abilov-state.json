@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1798459854.159963,
+  "updated_ts": 1798459924.033399,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 16,
+      "loop_n": 17,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1798459854.159075
+      "heartbeat_ts": 1798459924.0328991
     }
   },
   "control": {
@@ -2394,6 +2394,46 @@
             "px": 27972.75
           }
         ]
+      },
+      {
+        "symbol": "US100",
+        "side": "LONG",
+        "strategy": "confluence",
+        "entry": 27975.0,
+        "sl": 27739.05403955,
+        "tp_levels": [
+          28222.74325847,
+          28399.70272881,
+          28576.66219915,
+          28682.83788135
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_6",
+          "ema_trend",
+          "adx_strong",
+          "stoch",
+          "pat_pin_bar",
+          "pat_hammer",
+          "sentiment"
+        ],
+        "tp_idx": 0,
+        "opened_ts": 1798459862.7208881,
+        "ts": 1798459862.178386,
+        "timeframe": "1h",
+        "msg_id": 4101,
+        "updates": [
+          {
+            "t": 1798459862.7208881,
+            "kind": "open",
+            "px": 27975.0
+          }
+        ]
       }
     ],
     "closed": [
@@ -3817,6 +3857,11 @@
     },
     "news": [
       {
+        "title": "Can crypto self-custody survive the next decade?",
+        "source": "Cointelegraph",
+        "ts": 0
+      },
+      {
         "title": "UK clarifies when 0.5% transfer tax applies to tokenized funds",
         "source": "Cointelegraph",
         "ts": 0
@@ -3840,22 +3885,17 @@
         "title": "China warns of crypto mining malware targeting AI developers",
         "source": "Cointelegraph",
         "ts": 0
-      },
-      {
-        "title": "Here\u2019s what happened in crypto today",
-        "source": "Cointelegraph",
-        "ts": 0
       }
     ],
     "fx_rates": {
-      "XAUUSD": 3610.0,
-      "XAGUSD": 41.97,
+      "XAUUSD": 3613.1001,
+      "XAGUSD": 42.03,
       "EURUSD": 1.06781,
-      "GBPUSD": 1.27662,
-      "USDJPY": 162.75301,
-      "AUDUSD": 0.64952,
-      "NZDUSD": 0.53732,
-      "US100": 27971.0
+      "GBPUSD": 1.27668,
+      "USDJPY": 162.769,
+      "AUDUSD": 0.64939,
+      "NZDUSD": 0.53726,
+      "US100": 27954.75
     },
     "period_stats": {
       "day": {
