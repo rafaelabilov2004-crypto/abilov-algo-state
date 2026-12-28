@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1798427360.0576482,
+  "updated_ts": 1798429363.996421,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -11,7 +11,7 @@
       "loop_n": 2,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1798427360.057158
+      "heartbeat_ts": 1798429363.995729
     }
   },
   "control": {
@@ -2112,46 +2112,6 @@
         ]
       },
       {
-        "symbol": "NZDUSD",
-        "side": "LONG",
-        "strategy": "confluence",
-        "entry": 0.5396071672439575,
-        "sl": 0.53744874,
-        "tp_levels": [
-          0.54187352,
-          0.54349234,
-          0.54511116,
-          0.54608245
-        ],
-        "tp_sizes": [
-          0.25,
-          0.25,
-          0.2,
-          0.3
-        ],
-        "reasons": [
-          "confluence_6",
-          "ema_trend",
-          "rsi",
-          "macd",
-          "donchian",
-          "supertrend",
-          "sentiment"
-        ],
-        "tp_idx": 0,
-        "opened_ts": 1798121895.4011,
-        "ts": 1798121892.14348,
-        "timeframe": "1h",
-        "msg_id": 4049,
-        "updates": [
-          {
-            "t": 1798121895.401102,
-            "kind": "open",
-            "px": 0.5396071672439575
-          }
-        ]
-      },
-      {
         "symbol": "US30",
         "side": "LONG",
         "strategy": "confluence",
@@ -2305,7 +2265,7 @@
           "pat_pin_bar",
           "pat_hammer"
         ],
-        "tp_idx": 0,
+        "tp_idx": 1,
         "opened_ts": 1798410242.6144671,
         "ts": 1798410241.6323159,
         "timeframe": "1h",
@@ -2315,6 +2275,12 @@
             "t": 1798410242.614468,
             "kind": "open",
             "px": 49643.91015625
+          },
+          {
+            "t": 1798429363.56725,
+            "kind": "TP1",
+            "px": 48808.01227144,
+            "pct": 1.68
           }
         ]
       },
@@ -2359,6 +2325,57 @@
       }
     ],
     "closed": [
+      {
+        "symbol": "NZDUSD",
+        "side": "LONG",
+        "strategy": "confluence",
+        "entry": 0.5396071672439575,
+        "sl": 0.53744874,
+        "tp_levels": [
+          0.54187352,
+          0.54349234,
+          0.54511116,
+          0.54608245
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_6",
+          "ema_trend",
+          "rsi",
+          "macd",
+          "donchian",
+          "supertrend",
+          "sentiment"
+        ],
+        "tp_idx": 0,
+        "opened_ts": 1798121895.4011,
+        "ts": 1798121892.14348,
+        "timeframe": "1h",
+        "msg_id": 4049,
+        "updates": [
+          {
+            "t": 1798121895.401102,
+            "kind": "open",
+            "px": 0.5396071672439575
+          },
+          {
+            "t": 1798428342.40127,
+            "kind": "SL",
+            "px": 0.53744874,
+            "pct": -0.4
+          }
+        ],
+        "exit": 0.53744874,
+        "reason": "SL",
+        "pct": -0.4,
+        "r_multiple": -1.0,
+        "closed_ts": 1798428342.4012852
+      },
       {
         "symbol": "US100",
         "side": "LONG",
@@ -3688,55 +3705,6 @@
         "pct": -1.1,
         "r_multiple": -1.0,
         "closed_ts": 1798035157.1470988
-      },
-      {
-        "symbol": "USOIL",
-        "side": "LONG",
-        "strategy": "confluence",
-        "entry": 83.37999725341797,
-        "sl": 82.25922329,
-        "tp_levels": [
-          84.55680992,
-          85.39739039,
-          86.23797086,
-          86.74231915
-        ],
-        "tp_sizes": [
-          0.25,
-          0.25,
-          0.2,
-          0.3
-        ],
-        "reasons": [
-          "confluence_4",
-          "ema_trend",
-          "adx_strong",
-          "supertrend",
-          "sentiment"
-        ],
-        "tp_idx": 0,
-        "opened_ts": 1798009746.92509,
-        "ts": 1798009746.022122,
-        "timeframe": "1h",
-        "msg_id": 4020,
-        "updates": [
-          {
-            "t": 1798009746.925091,
-            "kind": "open",
-            "px": 83.37999725341797
-          },
-          {
-            "t": 1798017887.390643,
-            "kind": "SL",
-            "px": 82.25922329,
-            "pct": -1.34
-          }
-        ],
-        "exit": 82.25922329,
-        "reason": "SL",
-        "pct": -1.344,
-        "r_multiple": -1.0,
-        "closed_ts": 1798017887.390676
       }
     ]
   },
@@ -3747,6 +3715,11 @@
       "bias": 1
     },
     "news": [
+      {
+        "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+        "source": "Cointelegraph",
+        "ts": 0
+      },
       {
         "title": "Coinbase\u2019s Christmas exploit, Bitcoin\u2019s Santa rally: Hodler\u2019s Digest",
         "source": "Cointelegraph",
@@ -3771,22 +3744,17 @@
         "title": "US crypto regulation: The year in review and what\u2019s at stake in 2027",
         "source": "Cointelegraph",
         "ts": 0
-      },
-      {
-        "title": "EU\u2019s MiCA crypto register shows cracks 2 years after rollout",
-        "source": "Cointelegraph",
-        "ts": 0
       }
     ],
     "fx_rates": {
-      "XAUUSD": 3606.69995,
-      "XAGUSD": 41.935,
+      "XAUUSD": 3605.69995,
+      "XAGUSD": 41.97,
       "EURUSD": 1.06883,
-      "GBPUSD": 1.27696,
-      "USDJPY": 162.067,
-      "AUDUSD": 0.64935,
-      "NZDUSD": 0.53714,
-      "US100": 0.0
+      "GBPUSD": 1.27688,
+      "USDJPY": 162.15401,
+      "AUDUSD": 0.6496,
+      "NZDUSD": 0.53746,
+      "US100": 28087.5
     },
     "period_stats": {
       "day": {
@@ -3811,10 +3779,10 @@
   },
   "challenge": {
     "start": 1000.0,
-    "balance": 1981.4,
+    "balance": 1973.47,
     "currency": "$",
-    "total_return_pct": 98.14,
-    "closed": 1094,
+    "total_return_pct": 97.35,
+    "closed": 1095,
     "wins": 270,
     "peak": 2838.55
   }
