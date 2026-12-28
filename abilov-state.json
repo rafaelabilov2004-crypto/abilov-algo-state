@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1798459461.700232,
+  "updated_ts": 1798459528.6087239,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 10,
+      "loop_n": 11,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1798459461.6997068
+      "heartbeat_ts": 1798459528.6077619
     }
   },
   "control": {
@@ -49,11 +49,13 @@
     "net_pnl": -691.82
   },
   "stats": {
-    "signals": 2,
+    "signals": 4,
     "entries": 0,
     "closes": 0,
     "updates": 0,
-    "rejections": {},
+    "rejections": {
+      "max_drawdown:0.151>=0.15": 2
+    },
     "wins": 0,
     "losses": 0
   },
@@ -63,8 +65,8 @@
     "usdt": null,
     "coins": [],
     "prices": {
-      "BTC/USDT": 0.0,
-      "ETH/USDT": 0.0
+      "BTC/USDT": 48327.9,
+      "ETH/USDT": 1599.92
     }
   },
   "open_positions": [],
@@ -3775,6 +3777,11 @@
     },
     "news": [
       {
+        "title": "UK clarifies when 0.5% transfer tax applies to tokenized funds",
+        "source": "Cointelegraph",
+        "ts": 0
+      },
+      {
         "title": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex",
         "source": "Cointelegraph",
         "ts": 0
@@ -3798,22 +3805,17 @@
         "title": "Here\u2019s what happened in crypto today",
         "source": "Cointelegraph",
         "ts": 0
-      },
-      {
-        "title": "No \u2018Merry Christmas\u2019 for crypto as holiday hacks hit record high",
-        "source": "Cointelegraph",
-        "ts": 0
       }
     ],
     "fx_rates": {
-      "XAUUSD": 3611.30005,
+      "XAUUSD": 3609.69995,
       "XAGUSD": 42.0,
-      "EURUSD": 1.06826,
-      "GBPUSD": 1.27733,
-      "USDJPY": 162.692,
-      "AUDUSD": 0.6499,
-      "NZDUSD": 0.53763,
-      "US100": 27979.5
+      "EURUSD": 1.06792,
+      "GBPUSD": 1.27694,
+      "USDJPY": 162.707,
+      "AUDUSD": 0.64973,
+      "NZDUSD": 0.53749,
+      "US100": 27974.25
     },
     "period_stats": {
       "day": {
