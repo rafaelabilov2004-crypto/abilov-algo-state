@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1798538324.808542,
+  "updated_ts": 1798545684.305123,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 328,
+      "loop_n": 329,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1798538324.808021
+      "heartbeat_ts": 1798545684.304584
     }
   },
   "control": {
@@ -49,12 +49,12 @@
     "net_pnl": -691.82
   },
   "stats": {
-    "signals": 65,
+    "signals": 69,
     "entries": 0,
     "closes": 0,
     "updates": 0,
     "rejections": {
-      "max_drawdown:0.151>=0.15": 63
+      "max_drawdown:0.151>=0.15": 67
     },
     "wins": 0,
     "losses": 0
@@ -65,8 +65,8 @@
     "usdt": null,
     "coins": [],
     "prices": {
-      "BTC/USDT": 48868.2,
-      "ETH/USDT": 1547.27
+      "BTC/USDT": 48802.8,
+      "ETH/USDT": 1567.91
     }
   },
   "open_positions": [],
@@ -2430,6 +2430,43 @@
             "px": 1558.989990234375
           }
         ]
+      },
+      {
+        "symbol": "US100",
+        "side": "SHORT",
+        "strategy": "confluence",
+        "entry": 28119.0,
+        "sl": 28307.66188448,
+        "tp_levels": [
+          27920.9050213,
+          27779.40860794,
+          27637.91219458,
+          27553.01434657
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_3",
+          "rsi",
+          "macd",
+          "supertrend"
+        ],
+        "tp_idx": 0,
+        "opened_ts": 1798540534.785784,
+        "ts": 1798540532.831298,
+        "timeframe": "1h",
+        "msg_id": 4116,
+        "updates": [
+          {
+            "t": 1798540534.7857852,
+            "kind": "open",
+            "px": 28119.0
+          }
+        ]
       }
     ],
     "closed": [
@@ -3849,6 +3886,21 @@
     },
     "news": [
       {
+        "title": "Bitcoin capital outflows hit \u2018record\u2019 pace as realized cap falls 6.6%",
+        "source": "Cointelegraph",
+        "ts": 0
+      },
+      {
+        "title": "Crypto\u2019s biggest market winners and losers of 2026",
+        "source": "Cointelegraph",
+        "ts": 0
+      },
+      {
+        "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
+        "source": "Cointelegraph",
+        "ts": 0
+      },
+      {
         "title": "Lido plans January governance vote for post-quantum staking transition",
         "source": "Cointelegraph",
         "ts": 0
@@ -3862,32 +3914,17 @@
         "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
         "source": "Cointelegraph",
         "ts": 0
-      },
-      {
-        "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
-        "source": "Cointelegraph",
-        "ts": 0
-      },
-      {
-        "title": "Here\u2019s what happened in crypto today",
-        "source": "Cointelegraph",
-        "ts": 0
-      },
-      {
-        "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
-        "source": "Cointelegraph",
-        "ts": 0
       }
     ],
     "fx_rates": {
-      "XAUUSD": 3621.1001,
-      "XAGUSD": 42.825,
-      "EURUSD": 1.06712,
-      "GBPUSD": 1.27903,
-      "USDJPY": 162.745,
-      "AUDUSD": 0.65266,
-      "NZDUSD": 0.53842,
-      "US100": 28125.5
+      "XAUUSD": 3604.69995,
+      "XAGUSD": 42.76,
+      "EURUSD": 1.06815,
+      "GBPUSD": 1.27931,
+      "USDJPY": 162.769,
+      "AUDUSD": 0.65142,
+      "NZDUSD": 0.53807,
+      "US100": 28080.5
     },
     "period_stats": {
       "day": {
