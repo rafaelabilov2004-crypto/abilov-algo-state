@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1798528663.362582,
+  "updated_ts": 1798535993.73057,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 326,
+      "loop_n": 327,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1798528663.362278
+      "heartbeat_ts": 1798535993.730311
     }
   },
   "control": {
@@ -49,12 +49,12 @@
     "net_pnl": -691.82
   },
   "stats": {
-    "signals": 57,
+    "signals": 61,
     "entries": 0,
     "closes": 0,
     "updates": 0,
     "rejections": {
-      "max_drawdown:0.151>=0.15": 55
+      "max_drawdown:0.151>=0.15": 59
     },
     "wins": 0,
     "losses": 0
@@ -65,8 +65,8 @@
     "usdt": null,
     "coins": [],
     "prices": {
-      "BTC/USDT": 48908.6,
-      "ETH/USDT": 1636.36
+      "BTC/USDT": 48879.0,
+      "ETH/USDT": 1613.7
     }
   },
   "open_positions": [],
@@ -2317,46 +2317,6 @@
         ]
       },
       {
-        "symbol": "XAGUSD",
-        "side": "SHORT",
-        "strategy": "confluence",
-        "entry": 41.9900016784668,
-        "sl": 42.78436127,
-        "tp_levels": [
-          41.15592411,
-          40.56015442,
-          39.96438472,
-          39.60692291
-        ],
-        "tp_sizes": [
-          0.25,
-          0.25,
-          0.2,
-          0.3
-        ],
-        "reasons": [
-          "confluence_6",
-          "rsi",
-          "macd",
-          "supertrend",
-          "pat_pin_bar",
-          "pat_hammer",
-          "pat_structure"
-        ],
-        "tp_idx": 0,
-        "opened_ts": 1798460393.160619,
-        "ts": 1798460392.607967,
-        "timeframe": "1h",
-        "msg_id": 4102,
-        "updates": [
-          {
-            "t": 1798460393.160619,
-            "kind": "open",
-            "px": 41.9900016784668
-          }
-        ]
-      },
-      {
         "symbol": "NZDUSD",
         "side": "LONG",
         "strategy": "confluence",
@@ -2432,9 +2392,98 @@
             "px": 48690.9609375
           }
         ]
+      },
+      {
+        "symbol": "USOIL",
+        "side": "LONG",
+        "strategy": "confluence",
+        "entry": 80.70999908447266,
+        "sl": 79.56180474,
+        "tp_levels": [
+          81.91560314,
+          82.7767489,
+          83.63789466,
+          84.15458211
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_4",
+          "rsi",
+          "macd",
+          "pat_structure",
+          "sentiment"
+        ],
+        "tp_idx": 0,
+        "opened_ts": 1798528750.6083388,
+        "ts": 1798528750.055489,
+        "timeframe": "1h",
+        "msg_id": 4111,
+        "updates": [
+          {
+            "t": 1798528750.608341,
+            "kind": "open",
+            "px": 80.70999908447266
+          }
+        ]
       }
     ],
     "closed": [
+      {
+        "symbol": "XAGUSD",
+        "side": "SHORT",
+        "strategy": "confluence",
+        "entry": 41.9900016784668,
+        "sl": 42.78436127,
+        "tp_levels": [
+          41.15592411,
+          40.56015442,
+          39.96438472,
+          39.60692291
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_6",
+          "rsi",
+          "macd",
+          "supertrend",
+          "pat_pin_bar",
+          "pat_hammer",
+          "pat_structure"
+        ],
+        "tp_idx": 0,
+        "opened_ts": 1798460393.160619,
+        "ts": 1798460392.607967,
+        "timeframe": "1h",
+        "msg_id": 4102,
+        "updates": [
+          {
+            "t": 1798460393.160619,
+            "kind": "open",
+            "px": 41.9900016784668
+          },
+          {
+            "t": 1798528748.8049269,
+            "kind": "SL",
+            "px": 42.78436127,
+            "pct": -1.89
+          }
+        ],
+        "exit": 42.78436127,
+        "reason": "SL",
+        "pct": -1.892,
+        "r_multiple": -1.0,
+        "closed_ts": 1798528748.804941
+      },
       {
         "symbol": "ETHUSD",
         "side": "SHORT",
@@ -3789,55 +3838,6 @@
         "pct": -0.4,
         "r_multiple": -1.0,
         "closed_ts": 1798085336.899573
-      },
-      {
-        "symbol": "NZDUSD",
-        "side": "SHORT",
-        "strategy": "confluence",
-        "entry": 0.5367398262023926,
-        "sl": 0.53888679,
-        "tp_levels": [
-          0.53448552,
-          0.5328753,
-          0.53126508,
-          0.53029895
-        ],
-        "tp_sizes": [
-          0.25,
-          0.25,
-          0.2,
-          0.3
-        ],
-        "reasons": [
-          "confluence_4",
-          "rsi",
-          "macd",
-          "supertrend",
-          "pat_structure"
-        ],
-        "tp_idx": 0,
-        "opened_ts": 1798009235.083959,
-        "ts": 1798009234.323006,
-        "timeframe": "1h",
-        "msg_id": 4017,
-        "updates": [
-          {
-            "t": 1798009235.08396,
-            "kind": "open",
-            "px": 0.5367398262023926
-          },
-          {
-            "t": 1798084699.0537422,
-            "kind": "SL",
-            "px": 0.53888679,
-            "pct": -0.4
-          }
-        ],
-        "exit": 0.53888679,
-        "reason": "SL",
-        "pct": -0.4,
-        "r_multiple": -1.0,
-        "closed_ts": 1798084699.0537589
       }
     ]
   },
@@ -3848,6 +3848,11 @@
       "bias": 1
     },
     "news": [
+      {
+        "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
+        "source": "Cointelegraph",
+        "ts": 0
+      },
       {
         "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
         "source": "Cointelegraph",
@@ -3872,22 +3877,17 @@
         "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
         "source": "Cointelegraph",
         "ts": 0
-      },
-      {
-        "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
-        "source": "Cointelegraph",
-        "ts": 0
       }
     ],
     "fx_rates": {
-      "XAUUSD": 3631.0,
-      "XAGUSD": 42.86,
-      "EURUSD": 1.06701,
-      "GBPUSD": 1.27758,
-      "USDJPY": 162.686,
-      "AUDUSD": 0.6521,
-      "NZDUSD": 0.53804,
-      "US100": 28239.0
+      "XAUUSD": 3630.1001,
+      "XAGUSD": 42.945,
+      "EURUSD": 1.06769,
+      "GBPUSD": 1.27931,
+      "USDJPY": 162.687,
+      "AUDUSD": 0.65283,
+      "NZDUSD": 0.53894,
+      "US100": 28162.0
     },
     "period_stats": {
       "day": {
@@ -3912,10 +3912,10 @@
   },
   "challenge": {
     "start": 1000.0,
-    "balance": 1901.52,
+    "balance": 1865.55,
     "currency": "$",
-    "total_return_pct": 90.15,
-    "closed": 1101,
+    "total_return_pct": 86.56,
+    "closed": 1102,
     "wins": 271,
     "peak": 2838.55
   }
