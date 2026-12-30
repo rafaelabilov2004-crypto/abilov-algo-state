@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1798629839.505431,
+  "updated_ts": 1798631774.668378,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 1,
+      "loop_n": 2,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1798629839.5049758
+      "heartbeat_ts": 1798631774.6675992
     }
   },
   "control": {
@@ -49,11 +49,13 @@
     "net_pnl": -691.82
   },
   "stats": {
-    "signals": 0,
+    "signals": 4,
     "entries": 0,
     "closes": 0,
     "updates": 0,
-    "rejections": {},
+    "rejections": {
+      "max_drawdown:0.151>=0.15": 2
+    },
     "wins": 0,
     "losses": 0
   },
@@ -63,8 +65,8 @@
     "usdt": null,
     "coins": [],
     "prices": {
-      "BTC/USDT": 0.0,
-      "ETH/USDT": 0.0
+      "BTC/USDT": 48310.3,
+      "ETH/USDT": 1607.09
     }
   },
   "open_positions": [],
@@ -3843,6 +3845,11 @@
     },
     "news": [
       {
+        "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+        "source": "Cointelegraph",
+        "ts": 0
+      },
+      {
         "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
         "source": "Cointelegraph",
         "ts": 0
@@ -3866,22 +3873,17 @@
         "title": "South Korea blocks Naver Financial\u2019s bid for Upbit operator Dunamu",
         "source": "Cointelegraph",
         "ts": 0
-      },
-      {
-        "title": "Here\u2019s what happened in crypto today",
-        "source": "Cointelegraph",
-        "ts": 0
       }
     ],
     "fx_rates": {
-      "XAUUSD": 3553.6001,
-      "XAGUSD": 41.045,
-      "EURUSD": 1.06135,
-      "GBPUSD": 1.27116,
-      "USDJPY": 162.46001,
-      "AUDUSD": 0.6483,
-      "NZDUSD": 0.53599,
-      "US100": 28094.5
+      "XAUUSD": 3549.69995,
+      "XAGUSD": 41.01,
+      "EURUSD": 1.0609,
+      "GBPUSD": 1.27071,
+      "USDJPY": 162.47501,
+      "AUDUSD": 0.64821,
+      "NZDUSD": 0.5357,
+      "US100": 28114.5
     },
     "period_stats": {
       "day": {
