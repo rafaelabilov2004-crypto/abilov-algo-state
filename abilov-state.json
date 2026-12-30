@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1798623140.589355,
+  "updated_ts": 1798628667.8020082,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 2,
+      "loop_n": 0,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1798623140.588794
+      "heartbeat_ts": 1798628667.80174
     }
   },
   "control": {
@@ -49,13 +49,11 @@
     "net_pnl": -691.82
   },
   "stats": {
-    "signals": 6,
+    "signals": 0,
     "entries": 0,
     "closes": 0,
     "updates": 0,
-    "rejections": {
-      "max_drawdown:0.151>=0.15": 4
-    },
+    "rejections": {},
     "wins": 0,
     "losses": 0
   },
@@ -65,8 +63,8 @@
     "usdt": null,
     "coins": [],
     "prices": {
-      "BTC/USDT": 48249.9,
-      "ETH/USDT": 1561.28
+      "BTC/USDT": 0.0,
+      "ETH/USDT": 0.0
     }
   },
   "open_positions": [],
@@ -1411,7 +1409,7 @@
           "donchian",
           "vol_expansion"
         ],
-        "tp_idx": 2,
+        "tp_idx": 3,
         "opened_ts": 1797270428.352256,
         "ts": 1797270424.559616,
         "timeframe": "1h",
@@ -1433,6 +1431,12 @@
             "kind": "TP2",
             "px": 1.27564985,
             "pct": 0.72
+          },
+          {
+            "t": 1798624044.6319602,
+            "kind": "TP3",
+            "px": 1.27179515,
+            "pct": 1.02
           }
         ]
       },
@@ -1463,7 +1467,7 @@
           "supertrend",
           "pat_structure"
         ],
-        "tp_idx": 2,
+        "tp_idx": 3,
         "opened_ts": 1797413516.132721,
         "ts": 1797413515.2153049,
         "timeframe": "1h",
@@ -1485,6 +1489,12 @@
             "kind": "TP2",
             "px": 1.06455064,
             "pct": 0.72
+          },
+          {
+            "t": 1798624045.2262661,
+            "kind": "TP3",
+            "px": 1.06133383,
+            "pct": 1.02
           }
         ]
       },
@@ -2328,7 +2338,7 @@
           "pat_hammer",
           "pat_structure"
         ],
-        "tp_idx": 0,
+        "tp_idx": 1,
         "opened_ts": 1798559497.0102882,
         "ts": 1798559496.407765,
         "timeframe": "1h",
@@ -2338,6 +2348,12 @@
             "t": 1798559497.010289,
             "kind": "open",
             "px": 0.651296079158783
+          },
+          {
+            "t": 1798625052.600825,
+            "kind": "TP1",
+            "px": 0.64856064,
+            "pct": 0.42
           }
         ]
       },
@@ -3781,11 +3797,26 @@
   },
   "market_extras": {
     "sentiment": {
-      "index": 10,
+      "index": null,
       "label": "Miedo extremo",
       "bias": 1
     },
     "news": [
+      {
+        "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
+        "source": "Cointelegraph",
+        "ts": 0
+      },
+      {
+        "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
+        "source": "Cointelegraph",
+        "ts": 0
+      },
+      {
+        "title": "Bittensor stops producing blocks amid suspected crypto exploit",
+        "source": "Cointelegraph",
+        "ts": 0
+      },
       {
         "title": "What EU crypto users need to know about the Jan. 1 tax deadline",
         "source": "Cointelegraph",
@@ -3800,32 +3831,17 @@
         "title": "Here\u2019s what happened in crypto today",
         "source": "Cointelegraph",
         "ts": 0
-      },
-      {
-        "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
-        "source": "Cointelegraph",
-        "ts": 0
-      },
-      {
-        "title": "Microsoft AI CEO calls for \u2018outright ban\u2019 on self-sustaining AI agents",
-        "source": "Cointelegraph",
-        "ts": 0
-      },
-      {
-        "title": "21Shares to shutter 9 US crypto ETFs in January",
-        "source": "Cointelegraph",
-        "ts": 0
       }
     ],
     "fx_rates": {
-      "XAUUSD": 3562.1001,
-      "XAGUSD": 41.315,
-      "EURUSD": 0.0,
-      "GBPUSD": 1.27118,
-      "USDJPY": 162.45799,
+      "XAUUSD": 3555.8999,
+      "XAGUSD": 41.185,
+      "EURUSD": 1.06135,
+      "GBPUSD": 1.27112,
+      "USDJPY": 162.444,
       "AUDUSD": 0.64847,
-      "NZDUSD": 0.53579,
-      "US100": 28100.25
+      "NZDUSD": 0.53611,
+      "US100": 28109.75
     },
     "period_stats": {
       "day": {
