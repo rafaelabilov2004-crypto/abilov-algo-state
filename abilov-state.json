@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1798641169.663035,
+  "updated_ts": 1798641236.5222888,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 85,
+      "loop_n": 86,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1798641169.662307
+      "heartbeat_ts": 1798641236.521736
     }
   },
   "control": {
@@ -2324,6 +2324,44 @@
             "px": 76.93000030517578
           }
         ]
+      },
+      {
+        "symbol": "NVDA",
+        "side": "SHORT",
+        "strategy": "confluence",
+        "entry": 139.47500610351562,
+        "sl": 142.90336022,
+        "tp_levels": [
+          135.87523429,
+          133.3039687,
+          130.73270312,
+          129.18994377
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_4",
+          "rsi",
+          "macd",
+          "pat_engulfing",
+          "pat_structure"
+        ],
+        "tp_idx": 0,
+        "opened_ts": 1798641236.517322,
+        "ts": 1798641235.873267,
+        "timeframe": "1h",
+        "msg_id": 4142,
+        "updates": [
+          {
+            "t": 1798641236.517323,
+            "kind": "open",
+            "px": 139.47500610351562
+          }
+        ]
       }
     ],
     "closed": [
@@ -3733,14 +3771,14 @@
       }
     ],
     "fx_rates": {
-      "XAUUSD": 3557.19995,
-      "XAGUSD": 41.44,
-      "EURUSD": 1.06146,
-      "GBPUSD": 1.27184,
-      "USDJPY": 162.40199,
-      "AUDUSD": 0.64784,
-      "NZDUSD": 0.53599,
-      "US100": 28158.25
+      "XAUUSD": 3556.0,
+      "XAGUSD": 41.41,
+      "EURUSD": 1.06168,
+      "GBPUSD": 1.27189,
+      "USDJPY": 162.371,
+      "AUDUSD": 0.64771,
+      "NZDUSD": 0.53593,
+      "US100": 28151.75
     },
     "period_stats": {
       "day": {
