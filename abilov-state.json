@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1798628667.8020082,
+  "updated_ts": 1798629839.505431,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 0,
+      "loop_n": 1,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1798628667.80174
+      "heartbeat_ts": 1798629839.5049758
     }
   },
   "control": {
@@ -2395,6 +2395,46 @@
             "px": 162.40199279785156
           }
         ]
+      },
+      {
+        "symbol": "USOIL",
+        "side": "SHORT",
+        "strategy": "confluence",
+        "entry": 76.93000030517578,
+        "sl": 78.07638653,
+        "tp_levels": [
+          75.72629477,
+          74.8665051,
+          74.00671543,
+          73.49084163
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_6",
+          "ema_trend",
+          "adx_strong",
+          "macd",
+          "donchian",
+          "supertrend",
+          "pat_structure"
+        ],
+        "tp_idx": 0,
+        "opened_ts": 1798629839.498955,
+        "ts": 1798629838.593291,
+        "timeframe": "1h",
+        "msg_id": 4136,
+        "updates": [
+          {
+            "t": 1798629839.4989572,
+            "kind": "open",
+            "px": 76.93000030517578
+          }
+        ]
       }
     ],
     "closed": [
@@ -3797,7 +3837,7 @@
   },
   "market_extras": {
     "sentiment": {
-      "index": null,
+      "index": 10,
       "label": "Miedo extremo",
       "bias": 1
     },
@@ -3834,14 +3874,14 @@
       }
     ],
     "fx_rates": {
-      "XAUUSD": 3555.8999,
-      "XAGUSD": 41.185,
+      "XAUUSD": 3553.6001,
+      "XAGUSD": 41.045,
       "EURUSD": 1.06135,
-      "GBPUSD": 1.27112,
-      "USDJPY": 162.444,
-      "AUDUSD": 0.64847,
-      "NZDUSD": 0.53611,
-      "US100": 28109.75
+      "GBPUSD": 1.27116,
+      "USDJPY": 162.46001,
+      "AUDUSD": 0.6483,
+      "NZDUSD": 0.53599,
+      "US100": 28094.5
     },
     "period_stats": {
       "day": {
