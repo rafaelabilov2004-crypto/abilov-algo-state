@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1798705009.048206,
+  "updated_ts": 1798705073.037431,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 488,
+      "loop_n": 489,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1798705009.047505
+      "heartbeat_ts": 1798705073.037106
     }
   },
   "control": {
@@ -2432,6 +2432,45 @@
             "t": 1798702406.636393,
             "kind": "open",
             "px": 0.64939284324646
+          }
+        ]
+      },
+      {
+        "symbol": "XAUUSD",
+        "side": "LONG",
+        "strategy": "confluence",
+        "entry": 3572.0,
+        "sl": 3535.3615919,
+        "tp_levels": [
+          3610.4703285,
+          3637.94913457,
+          3665.42794064,
+          3681.91522429
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_5",
+          "rsi",
+          "macd",
+          "supertrend",
+          "pat_structure",
+          "sentiment"
+        ],
+        "tp_idx": 0,
+        "opened_ts": 1798705073.0326312,
+        "ts": 1798705072.501183,
+        "timeframe": "1h",
+        "msg_id": 4169,
+        "updates": [
+          {
+            "t": 1798705073.032632,
+            "kind": "open",
+            "px": 3572.0
           }
         ]
       }
