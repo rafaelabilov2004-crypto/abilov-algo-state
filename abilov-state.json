@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1798729609.3662982,
+  "updated_ts": 1798729800.540558,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 78,
+      "loop_n": 79,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1798729609.262072
+      "heartbeat_ts": 1798729800.540055
     }
   },
   "control": {
@@ -2549,6 +2549,46 @@
             "px": 1.0606703758239746
           }
         ]
+      },
+      {
+        "symbol": "AAPL",
+        "side": "LONG",
+        "strategy": "confluence",
+        "entry": 338.9700012207031,
+        "sl": 335.12911232,
+        "tp_levels": [
+          343.00293456,
+          345.88360123,
+          348.76426791,
+          350.49266791
+        ],
+        "tp_sizes": [
+          0.25,
+          0.25,
+          0.2,
+          0.3
+        ],
+        "reasons": [
+          "confluence_6",
+          "ema_trend",
+          "adx_strong",
+          "stoch",
+          "pat_pin_bar",
+          "pat_hammer",
+          "sentiment"
+        ],
+        "tp_idx": 0,
+        "opened_ts": 1798729800.536442,
+        "ts": 1798729794.76655,
+        "timeframe": "1h",
+        "msg_id": 4175,
+        "updates": [
+          {
+            "t": 1798729800.536443,
+            "kind": "open",
+            "px": 338.9700012207031
+          }
+        ]
       }
     ],
     "closed": [
@@ -4003,11 +4043,11 @@
     "fx_rates": {
       "XAUUSD": 0.0,
       "XAGUSD": 0.0,
-      "EURUSD": 1.0582,
-      "GBPUSD": 1.27065,
-      "USDJPY": 162.75999,
-      "AUDUSD": 0.64986,
-      "NZDUSD": 0.5347,
+      "EURUSD": 1.05854,
+      "GBPUSD": 1.27044,
+      "USDJPY": 162.757,
+      "AUDUSD": 0.64969,
+      "NZDUSD": 0.53453,
       "US100": 0.0
     },
     "period_stats": {
