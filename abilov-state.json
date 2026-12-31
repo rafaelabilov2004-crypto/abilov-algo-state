@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1798739478.957899,
+  "updated_ts": 1798743066.005856,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 1,
+      "loop_n": 2,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1798739478.957273
+      "heartbeat_ts": 1798743066.005344
     }
   },
   "control": {
@@ -49,11 +49,13 @@
     "net_pnl": -691.82
   },
   "stats": {
-    "signals": 0,
+    "signals": 4,
     "entries": 0,
     "closes": 0,
     "updates": 0,
-    "rejections": {},
+    "rejections": {
+      "max_drawdown:0.151>=0.15": 2
+    },
     "wins": 0,
     "losses": 0
   },
@@ -63,8 +65,8 @@
     "usdt": null,
     "coins": [],
     "prices": {
-      "BTC/USDT": 0.0,
-      "ETH/USDT": 0.0
+      "BTC/USDT": 50292.1,
+      "ETH/USDT": 1602.53
     }
   },
   "open_positions": [],
@@ -3944,6 +3946,11 @@
     },
     "news": [
       {
+        "title": "Crypto\u2019s New Year\u2019s resolutions: What industry leaders want to see in 2027",
+        "source": "Cointelegraph",
+        "ts": 0
+      },
+      {
         "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
         "source": "Cointelegraph",
         "ts": 0
@@ -3967,21 +3974,16 @@
         "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
         "source": "Cointelegraph",
         "ts": 0
-      },
-      {
-        "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
-        "source": "Cointelegraph",
-        "ts": 0
       }
     ],
     "fx_rates": {
       "XAUUSD": 0.0,
       "XAGUSD": 0.0,
-      "EURUSD": 1.05485,
-      "GBPUSD": 1.26764,
-      "USDJPY": 162.85699,
-      "AUDUSD": 0.64796,
-      "NZDUSD": 0.53251,
+      "EURUSD": 1.05474,
+      "GBPUSD": 1.26731,
+      "USDJPY": 162.91299,
+      "AUDUSD": 0.64784,
+      "NZDUSD": 0.53237,
       "US100": 0.0
     },
     "period_stats": {
