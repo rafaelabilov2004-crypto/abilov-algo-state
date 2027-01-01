@@ -1,5 +1,5 @@
 {
-  "updated_ts": 1798799814.708729,
+  "updated_ts": 1798803505.0300229,
   "meta": {
     "mode": "paper",
     "post_mode": "bot",
@@ -8,10 +8,10 @@
     "broker": "paper",
     "paused": false,
     "health": {
-      "loop_n": 0,
+      "loop_n": 2,
       "errors_1h": 0,
       "feed_ok": true,
-      "heartbeat_ts": 1798799814.708527
+      "heartbeat_ts": 1798803505.029715
     }
   },
   "control": {
@@ -49,11 +49,13 @@
     "net_pnl": -691.82
   },
   "stats": {
-    "signals": 0,
+    "signals": 4,
     "entries": 0,
     "closes": 0,
     "updates": 0,
-    "rejections": {},
+    "rejections": {
+      "max_drawdown:0.151>=0.15": 2
+    },
     "wins": 0,
     "losses": 0
   },
@@ -63,8 +65,8 @@
     "usdt": null,
     "coins": [],
     "prices": {
-      "BTC/USDT": 0.0,
-      "ETH/USDT": 0.0
+      "BTC/USDT": 49387.7,
+      "ETH/USDT": 1622.85
     }
   },
   "open_positions": [],
@@ -3991,6 +3993,11 @@
     },
     "news": [
       {
+        "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+        "source": "Cointelegraph",
+        "ts": 0
+      },
+      {
         "title": "Crypto\u2019s New Year\u2019s resolutions: What industry leaders want to see in 2027",
         "source": "Cointelegraph",
         "ts": 0
@@ -4012,11 +4019,6 @@
       },
       {
         "title": "A serial hacker? Bittensor attacker\u2019s wallets linked to 19 incidents",
-        "source": "Cointelegraph",
-        "ts": 0
-      },
-      {
-        "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
         "source": "Cointelegraph",
         "ts": 0
       }
